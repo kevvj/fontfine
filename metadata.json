@@ -27931,6 +27931,18 @@
     ],
     "animation": "bounce"
   },
+  "mouse-field": {
+    "category": "Nature",
+    "tags": [
+      "mouse",
+      "field",
+      "rat",
+      "animal",
+      "rodent",
+      "raton"
+    ],
+    "animation": "bounce"
+  },
   "mouth": {
     "category": "People",
     "tags": [
@@ -29278,6 +29290,29 @@
     ],
     "animation": "pop"
   },
+  "panel-ews": {
+    "category": "Technology",
+    "tags": [
+      "panel",
+      "ews",
+      "emergency",
+      "warning",
+      "system",
+      "alarm"
+    ],
+    "animation": "pulse"
+  },
+  "panel-fire": {
+    "category": "Technology",
+    "tags": [
+      "panel",
+      "fire",
+      "alarm",
+      "control",
+      "emergency"
+    ],
+    "animation": "pulse"
+  },
   "panorama": {
     "category": "Media",
     "tags": [
@@ -29668,6 +29703,19 @@
       "write"
     ],
     "animation": "shake"
+  },
+  "pen-field": {
+    "category": "Technology",
+    "tags": [
+      "pen",
+      "field",
+      "edit",
+      "form",
+      "input",
+      "text",
+      "lapiz"
+    ],
+    "animation": "wiggle"
   },
   "pen-line": {
     "category": "Actions",
@@ -30953,6 +31001,28 @@
     ],
     "animation": "shake"
   },
+  "pinata": {
+    "category": "Objects",
+    "tags": [
+      "pinata",
+      "party",
+      "candy",
+      "mexican",
+      "donkey"
+    ],
+    "animation": "swing"
+  },
+  "pinball": {
+    "category": "Objects",
+    "tags": [
+      "pinball",
+      "arcade",
+      "game",
+      "bumper",
+      "ball"
+    ],
+    "animation": "bounce"
+  },
   "pineapple": {
     "category": "Nature",
     "tags": [
@@ -31004,6 +31074,17 @@
       "tube"
     ],
     "animation": "pop"
+  },
+  "pipe-smoking": {
+    "category": "Objects",
+    "tags": [
+      "pipe",
+      "smoking",
+      "tobacco",
+      "smoke",
+      "pipa"
+    ],
+    "animation": "float"
   },
   "pipe-valve": {
     "category": "Objects",
@@ -31162,6 +31243,20 @@
       "avion"
     ],
     "animation": "float"
+  },
+  "plane-landing-gear": {
+    "category": "Technology",
+    "tags": [
+      "plane",
+      "landing",
+      "gear",
+      "wheels",
+      "airplane",
+      "aircraft",
+      "tren",
+      "aterrizaje"
+    ],
+    "animation": "nudge-down"
   },
   "plane-lock": {
     "category": "Places",
@@ -31514,6 +31609,18 @@
       "ficha"
     ],
     "animation": "spin"
+  },
+  "police-box": {
+    "category": "Places",
+    "tags": [
+      "police",
+      "box",
+      "telephone",
+      "booth",
+      "kiosk",
+      "cabina"
+    ],
+    "animation": "pulse"
   },
   "polish-zloty-sign": {
     "category": "Letters & Numbers",
@@ -31895,6 +32002,30 @@
     ],
     "animation": "pop"
   },
+  "pump": {
+    "category": "Objects",
+    "tags": [
+      "pump",
+      "air",
+      "bike",
+      "inflate",
+      "bomba",
+      "aire"
+    ],
+    "animation": "nudge-down"
+  },
+  "pump-impeller": {
+    "category": "Technology",
+    "tags": [
+      "pump",
+      "impeller",
+      "turbine",
+      "water",
+      "machine",
+      "bomba"
+    ],
+    "animation": "spin"
+  },
   "pump-medical": {
     "category": "Health",
     "tags": [
@@ -31930,6 +32061,17 @@
       "calabaza"
     ],
     "animation": "rock"
+  },
+  "puzzle": {
+    "category": "Objects",
+    "tags": [
+      "puzzle",
+      "jigsaw",
+      "piece",
+      "game",
+      "rompecabezas"
+    ],
+    "animation": "wiggle"
   },
   "puzzle-piece": {
     "category": "Objects",
@@ -32172,6 +32314,18 @@
       "winner"
     ],
     "animation": "pop"
+  },
+  "raygun": {
+    "category": "Technology",
+    "tags": [
+      "raygun",
+      "laser",
+      "space",
+      "alien",
+      "gun",
+      "pistola"
+    ],
+    "animation": "wiggle"
   },
   "receipt": {
     "category": "Objects",
@@ -32518,6 +32672,18 @@
     ],
     "animation": "spin"
   },
+  "reflect-both": {
+    "category": "Actions",
+    "tags": [
+      "reflect",
+      "both",
+      "mirror",
+      "flip",
+      "transform",
+      "reflejar"
+    ],
+    "animation": "pulse"
+  },
   "reflect-horizontal": {
     "category": "Interface",
     "tags": [
@@ -32854,6 +33020,17 @@
     ],
     "animation": "wiggle"
   },
+  "robot-astromech": {
+    "category": "Technology",
+    "tags": [
+      "robot",
+      "astromech",
+      "droid",
+      "space",
+      "bot"
+    ],
+    "animation": "wiggle"
+  },
   "robot-slash": {
     "category": "Technology",
     "tags": [
@@ -32903,6 +33080,19 @@
       "boost"
     ],
     "animation": "nudge-diag"
+  },
+  "roller-coaster": {
+    "category": "Places",
+    "tags": [
+      "roller",
+      "coaster",
+      "amusement",
+      "park",
+      "ride",
+      "montana",
+      "rusa"
+    ],
+    "animation": "nudge-right"
   },
   "rotate-exclamation": {
     "category": "Arrows",
@@ -33308,6 +33498,18 @@
     ],
     "animation": "wiggle"
   },
+  "saxophone-fire": {
+    "category": "Music & Audio",
+    "tags": [
+      "saxophone",
+      "fire",
+      "jazz",
+      "hot",
+      "sax",
+      "fuego"
+    ],
+    "animation": "shake"
+  },
   "scale-balanced": {
     "category": "Objects",
     "tags": [
@@ -33355,6 +33557,19 @@
       "bisturi"
     ],
     "animation": "rock"
+  },
+  "scalpel-line-dashed": {
+    "category": "Health",
+    "tags": [
+      "scalpel",
+      "line",
+      "dashed",
+      "surgery",
+      "cut",
+      "knife",
+      "bisturi"
+    ],
+    "animation": "wiggle"
   },
   "scan": {
     "category": "Actions",
@@ -33412,6 +33627,17 @@
       "pos"
     ],
     "animation": "pulse"
+  },
+  "scarecrow": {
+    "category": "Nature",
+    "tags": [
+      "scarecrow",
+      "farm",
+      "field",
+      "halloween",
+      "espantapajaros"
+    ],
+    "animation": "wiggle"
   },
   "scarf": {
     "category": "Objects",
@@ -33633,6 +33859,17 @@
     ],
     "animation": "flip"
   },
+  "scrubber": {
+    "category": "Objects",
+    "tags": [
+      "scrubber",
+      "sponge",
+      "clean",
+      "wash",
+      "esponja"
+    ],
+    "animation": "wiggle"
+  },
   "scythe": {
     "category": "Objects",
     "tags": [
@@ -33747,6 +33984,17 @@
       "glass"
     ],
     "animation": "pop"
+  },
+  "seats": {
+    "category": "Places",
+    "tags": [
+      "seats",
+      "theater",
+      "cinema",
+      "chairs",
+      "asientos"
+    ],
+    "animation": "bounce"
   },
   "section": {
     "category": "Letters & Numbers",
@@ -34220,6 +34468,18 @@
     ],
     "animation": "float"
   },
+  "ship-large": {
+    "category": "Places",
+    "tags": [
+      "ship",
+      "large",
+      "boat",
+      "cruise",
+      "ocean",
+      "barco"
+    ],
+    "animation": "float"
+  },
   "ship-slash": {
     "category": "Places",
     "tags": [
@@ -34335,6 +34595,18 @@
       "tienda"
     ],
     "animation": "pop"
+  },
+  "shop-24": {
+    "category": "Places",
+    "tags": [
+      "shop",
+      "24",
+      "open",
+      "always",
+      "store",
+      "tienda"
+    ],
+    "animation": "bounce"
   },
   "shop-lock": {
     "category": "Places",
@@ -34881,6 +35153,17 @@
     ],
     "animation": "pop"
   },
+  "skeleton": {
+    "category": "Health",
+    "tags": [
+      "skeleton",
+      "bones",
+      "halloween",
+      "body",
+      "esqueleto"
+    ],
+    "animation": "shake"
+  },
   "skeleton-ribs": {
     "category": "Health",
     "tags": [
@@ -35171,6 +35454,19 @@
       "nap",
       "rest",
       "dormir"
+    ],
+    "animation": "float"
+  },
+  "snow-blowing": {
+    "category": "Weather",
+    "tags": [
+      "snow",
+      "blowing",
+      "winter",
+      "wind",
+      "cold",
+      "nieve",
+      "viento"
     ],
     "animation": "float"
   },
@@ -37815,6 +38111,18 @@
       "shop",
       "market",
       "business",
+      "tienda"
+    ],
+    "animation": "bounce"
+  },
+  "store-24": {
+    "category": "Places",
+    "tags": [
+      "store",
+      "24",
+      "open",
+      "always",
+      "shop",
       "tienda"
     ],
     "animation": "bounce"
