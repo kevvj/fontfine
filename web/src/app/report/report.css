@@ -36,7 +36,10 @@ legend { padding: 0; margin-bottom: 7.5px; }
 }
 .partes .activa { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
 .nota { margin: 0; font-size: 15px; color: var(--texto-2); }
-.fallo { margin: 0; font-size: 16.25px; }
-.fallo a { color: inherit; }
 .boton:disabled { opacity: .5; cursor: not-allowed; }
-.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; padding: 0; border: 0; }
+section { border-top: 1px solid var(--borde); padding-top: 17.5px; }
+h3 { margin: 0 0 7.5px; font-size: 16.25px; }
+ul { list-style: none; margin: 0 0 12.5px; padding: 0; max-height: 200px; overflow: auto; }
+li { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 16.25px; }
+li span { min-width: 0; overflow-wrap: anywhere; }
+li small { display: block; }

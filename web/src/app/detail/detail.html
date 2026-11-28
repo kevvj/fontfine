@@ -54,5 +54,5 @@
     <button type="button" class="boton" (click)="copiar(icono().nombre, t().nombreCopiado)">{{ t().copiarNombre }}</button>
   </div>
   <p class="nota" [innerHTML]="t().notaColor"></p>
-  <div class="acciones"><button type="button" class="boton" (click)="reportar.emit()">{{ t().reportar }}</button></div>
+  @if (modoReporte()) { <div class="acciones"><button type="button" class="boton" (click)="reportar.emit()">{{ t().reportar }}</button></div> }
 </aside>

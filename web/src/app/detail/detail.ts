@@ -2,6 +2,7 @@ import { Component, computed, input, output } from '@angular/core';
 import { Icono, Movimiento, VERSIONES, Version, esRelleno, soloThinSolid, svgDe, versionDe } from '../data/types';
 import { t } from '../data/i18n';
 import { SvgPipe } from '../svg.pipe';
+import { modoReporte } from '../report/reports';
 
 @Component({
   selector: 'app-detalle',
@@ -32,6 +33,7 @@ export class Detalle {
   readonly etiqueta = output<string>();
   readonly avisar = output<string>();
   readonly reportar = output<void>();
+  protected readonly modoReporte = modoReporte;
 
   /** Las marcas solo muestran Thin y Solid. */
   protected readonly versiones = computed(() => (soloThinSolid(this.icono()) ? VERSIONES.filter((v) => v.id === 'thin' || v.id === 'solid') : VERSIONES));

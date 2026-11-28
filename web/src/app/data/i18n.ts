@@ -52,9 +52,8 @@ const en = {
   reportar: 'Report icon', reportarCorto: 'Report', elegirIcono: 'Icon', buscarIcono: 'Search an icon…', cambiarIcono: 'Change', todasVersiones: 'All',
   motivo: 'What is wrong?', opcional: '(optional)', sinMotivo: 'Rather not say', masDetalles: 'More details',
   motivos: { overflow: 'Lines stick out or overlap', unclear: 'It does not look like its name', variant: 'This variant looks worse or different', other: 'Something else' } as Record<string, string>,
-  notaReporte: 'No account needed. Reports are public on GitHub, so do not write personal data.',
-  enviar: 'Send report', enviando: 'Sending…', reporteEnviado: 'Report sent. Thank you!',
-  reporteLimite: 'Too many reports. Try again in a few minutes.', reporteFallo: 'It could not be sent. You can', abrirGithub: 'report it on GitHub.',
+  guardarReporte: 'Save', reporteGuardado: 'Saved', reporteFallo: 'Could not save in this browser', misReportes: (n: number) => `My list (${n})`,
+  quitar: 'Remove', copiarTodo: 'Copy all', vaciar: 'Clear list', reportesCopiados: 'List copied',
   // Docs
   enEstaPagina: 'On this page', documentacion: 'Documentation',
   intro: (n: number) => `fontfine is a free, open source set of ${n} icons. Every icon has 6 variants, its own animation and a stroke width you can change. It works with React, Angular, Vue, plain HTML and any server.`,
@@ -123,9 +122,8 @@ const es: Textos = {
   reportar: 'Reportar ícono', reportarCorto: 'Reportar', elegirIcono: 'Ícono', buscarIcono: 'Busca un ícono…', cambiarIcono: 'Cambiar', todasVersiones: 'Todas',
   motivo: '¿Qué está mal?', opcional: '(opcional)', sinMotivo: 'Prefiero no decir', masDetalles: 'Más detalles',
   motivos: { overflow: 'Hay líneas salidas o encimadas', unclear: 'No se parece a su nombre', variant: 'Esta versión se ve peor o distinta', other: 'Otra cosa' },
-  notaReporte: 'No necesitas cuenta. Los reportes son públicos en GitHub: no escribas datos personales.',
-  enviar: 'Enviar reporte', enviando: 'Enviando…', reporteEnviado: 'Reporte enviado. ¡Gracias!',
-  reporteLimite: 'Demasiados reportes. Prueba en unos minutos.', reporteFallo: 'No se pudo enviar. Puedes', abrirGithub: 'reportarlo en GitHub.',
+  guardarReporte: 'Guardar', reporteGuardado: 'Guardado', reporteFallo: 'No se pudo guardar en este navegador', misReportes: (n) => `Mi lista (${n})`,
+  quitar: 'Quitar', copiarTodo: 'Copiar todo', vaciar: 'Vaciar lista', reportesCopiados: 'Lista copiada',
   // Docs
   enEstaPagina: 'En esta página', documentacion: 'Documentación',
   intro: (n) => `fontfine es un set gratuito y de código abierto de ${n} íconos. Cada ícono tiene 6 versiones, su propia animación y un grosor de línea que puedes cambiar. Funciona con React, Angular, Vue, HTML puro y cualquier servidor.`,

@@ -6,7 +6,7 @@
   <nav class="menu" [attr.aria-label]="t().menu">
     <button type="button" [class.activa]="pagina() === 'icons'" (click)="verPagina('icons')">{{ t().icons }}</button>
     <button type="button" [class.activa]="pagina() === 'docs'" (click)="verPagina('docs')">{{ t().docs }}</button>
-    <button type="button" (click)="reportando.set(true)">{{ t().reportarCorto }}</button>
+    @if (modoReporte()) { <button type="button" (click)="reportando.set(true)">{{ t().reportarCorto }}@if (reportes().length) { ({{ reportes().length }}) }</button> }
     <a href="https://github.com/kevvj/fontfine" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <div class="barra-derecha">
@@ -144,7 +144,7 @@
 
 }
 
-@if (reportando()) {
+@if (modoReporte() && reportando()) {
   <app-reporte [inicial]="seleccionado()" [versionInicial]="seleccionado() ? versionActiva() : null" (cerrar)="reportando.set(false)" (avisar)="mostrarAviso($event)" />
 }
 

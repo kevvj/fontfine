@@ -6,6 +6,7 @@ import { cambiarIdioma, idioma, t } from './data/i18n';
 import { Detalle } from './detail/detail';
 import { Docs } from './docs/docs';
 import { Reporte } from './report/report';
+import { modoReporte, reportes } from './report/reports';
 
 const TODAS = 'All';
 /** Íconos por página en la rejilla. */
@@ -39,6 +40,9 @@ export class App {
     esRelleno(this.version()) ? this.version() : (VERSIONES.find((v) => v.grosor === this.grosor())?.id ?? null));
   protected readonly tema = signal<'claro' | 'oscuro'>('claro');
   protected readonly seleccionado = signal<Icono | null>(null);
+  /** Reportar es personal: solo aparece en el navegador donde se activó. */
+  protected readonly modoReporte = modoReporte;
+  protected readonly reportes = reportes;
   /** Formulario de reporte abierto. */
   protected readonly reportando = signal(false);
   protected readonly aviso = signal<string | null>(null);

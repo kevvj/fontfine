@@ -3,10 +3,11 @@ import { ICONOS } from '../data/icons.generated';
 import { Icono, VERSIONES, Version, normalizar, soloThinSolid } from '../data/types';
 import { t } from '../data/i18n';
 import { SvgPipe } from '../svg.pipe';
+import { guardarReportes, reportes, textoReportes } from './reports';
 
 type Parte = Version | 'all';
 
-/** Formulario para reportar un ícono: sin cuenta; solo se elige ícono y versión, los detalles son opcionales. */
+/** Formulario personal para anotar íconos por corregir (ver reports.ts). */
 @Component({ selector: 'app-reporte', imports: [SvgPipe], templateUrl: './report.html', styleUrl: './report.css' })
 export class Reporte {
   readonly inicial = input<Icono | null>(null);
@@ -21,8 +22,7 @@ export class Reporte {
   protected readonly version = linkedSignal<Parte>(() => this.versionInicial() ?? 'all');
   protected readonly motivo = signal('');
   protected readonly detalles = signal('');
-  protected readonly estado = signal<'listo' | 'enviando' | 'error' | 'limite'>('listo');
-  protected trampa = '';
+  protected readonly reportes = reportes;
 
   protected readonly opciones = computed(() => {
     const q = normalizar(this.busqueda());
@@ -47,12 +47,6 @@ export class Reporte {
   /** Versión válida para el ícono elegido (las marcas solo tienen Thin y Solid). */
   protected readonly parte = computed<Parte>(() => (this.versiones().some((v) => v.id === this.version()) ? this.version() : 'all'));
   protected readonly vista = computed<Version>(() => { const p = this.parte(); return p === 'all' ? 'light' : p; });
-  /** Plan B si el servidor falla: el mismo reporte ya escrito en GitHub. */
-  protected readonly enlace = computed(() => {
-    const nombre = this.icono()?.nombre;
-    const cuerpo = [`- Icon: \`${nombre}\``, `- Variant: ${this.parte()}`, ...(this.motivo() ? [`- Reason: ${this.motivo()}`] : []), '', this.detalles()].join('\n');
-    return `https://github.com/kevvj/fontfine/issues/new?${new URLSearchParams({ title: `Icon report: ${nombre} (${this.parte()})`, body: cuerpo })}`;
-  });
 
   private readonly dialogo = viewChild.required<ElementRef<HTMLDialogElement>>('dialogo');
 
@@ -75,25 +69,29 @@ export class Reporte {
     if (e.target === this.dialogo().nativeElement) this.dialogo().nativeElement.close();
   }
 
-  protected async enviar(e: Event): Promise<void> {
+  protected guardar(e: Event): void {
     e.preventDefault();
     const i = this.icono();
-    if (!i || this.estado() === 'enviando') return;
-    this.estado.set('enviando');
+    if (!i) return;
+    const ok = guardarReportes((l) => [...l, { icono: i.nombre, version: this.parte(), motivo: this.motivo(), detalles: this.detalles() }]);
+    this.avisar.emit(ok ? t().reporteGuardado : t().reporteFallo);
+    if (ok) this.dialogo().nativeElement.close();
+  }
+
+  protected quitar(n: number): void {
+    guardarReportes((l) => l.filter((_, i) => i !== n));
+  }
+
+  protected vaciar(): void {
+    guardarReportes(() => []);
+  }
+
+  protected async copiar(): Promise<void> {
     try {
-      const r = await fetch('/api/report', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ icon: i.nombre, variant: this.parte(), reason: this.motivo(), details: this.detalles(), website: this.trampa }),
-      });
-      if (r.ok && (await r.json()).ok) {
-        this.avisar.emit(t().reporteEnviado);
-        this.dialogo().nativeElement.close();
-        return;
-      }
-      this.estado.set(r.status === 429 ? 'limite' : 'error');
+      await navigator.clipboard.writeText(textoReportes());
+      this.avisar.emit(t().reportesCopiados);
     } catch {
-      this.estado.set('error');
+      this.avisar.emit(t().noCopiado);
     }
   }
 }

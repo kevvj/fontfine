@@ -1,5 +1,5 @@
 <dialog #dialogo aria-labelledby="titulo-reporte" (close)="cerrar.emit()" (mousedown)="fondo($event)">
-  <form (submit)="enviar($event)">
+  <form (submit)="guardar($event)">
     <header>
       <h2 id="titulo-reporte">{{ t().reportar }}</h2>
       <button type="button" class="cerrar" [attr.aria-label]="t().cerrar" (click)="dialogo.close()">
@@ -54,13 +54,24 @@
       <span>{{ t().masDetalles }} <small>{{ t().opcional }}</small></span>
       <textarea #det rows="3" maxlength="1000" [value]="detalles()" (input)="detalles.set(det.value)"></textarea>
     </label>
-    <input #web class="trampa" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" (input)="trampa = web.value" />
-    <p class="nota">{{ t().notaReporte }}</p>
+    <button type="submit" class="boton principal" [disabled]="!icono()">{{ t().guardarReporte }}</button>
 
-    @if (estado() === 'limite') { <p class="fallo" role="alert">{{ t().reporteLimite }}</p> }
-    @if (estado() === 'error') {
-      <p class="fallo" role="alert">{{ t().reporteFallo }} <a [href]="enlace()" target="_blank" rel="noopener">{{ t().abrirGithub }}</a></p>
+    @if (reportes().length) {
+      <section>
+        <h3>{{ t().misReportes(reportes().length) }}</h3>
+        <ul>
+          @for (r of reportes(); track $index) {
+            <li>
+              <span><strong>{{ r.icono }}</strong> · {{ r.version }} @if (r.detalles) { <small>{{ r.detalles }}</small> }</span>
+              <button type="button" class="cerrar" [attr.aria-label]="t().quitar + ' ' + r.icono" (click)="quitar($index)">✕</button>
+            </li>
+          }
+        </ul>
+        <div class="partes">
+          <button type="button" (click)="copiar()">{{ t().copiarTodo }}</button>
+          <button type="button" (click)="vaciar()">{{ t().vaciar }}</button>
+        </div>
+      </section>
     }
-    <button type="submit" class="boton principal" [disabled]="!icono() || estado() === 'enviando'">{{ estado() === 'enviando' ? t().enviando : t().enviar }}</button>
   </form>
 </dialog>
