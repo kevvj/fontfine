@@ -4132,6 +4132,18 @@
     ],
     "animation": "flip"
   },
+  "book-open-cover": {
+    "category": "Objects",
+    "tags": [
+      "book",
+      "open",
+      "cover",
+      "read",
+      "library",
+      "libro"
+    ],
+    "animation": "float"
+  },
   "book-open-lines": {
     "category": "Objects",
     "tags": [
@@ -4550,6 +4562,18 @@
     ],
     "animation": "rock"
   },
+  "bow-archery": {
+    "category": "Objects",
+    "tags": [
+      "bow",
+      "archery",
+      "arrow",
+      "archer",
+      "weapon",
+      "arco"
+    ],
+    "animation": "wiggle"
+  },
   "bow-arrow": {
     "category": "Objects",
     "tags": [
@@ -4890,6 +4914,19 @@
       "caja"
     ],
     "animation": "pop"
+  },
+  "box-open-full": {
+    "category": "Objects",
+    "tags": [
+      "box",
+      "open",
+      "full",
+      "package",
+      "unpack",
+      "items",
+      "caja"
+    ],
+    "animation": "bounce"
   },
   "box-taped": {
     "category": "Objects",
@@ -6178,6 +6215,18 @@
     ],
     "animation": "rock"
   },
+  "buoy-mooring": {
+    "category": "Objects",
+    "tags": [
+      "buoy",
+      "mooring",
+      "sea",
+      "boat",
+      "water",
+      "boya"
+    ],
+    "animation": "float"
+  },
   "burger": {
     "category": "Objects",
     "tags": [
@@ -6276,6 +6325,18 @@
       "explosion"
     ],
     "animation": "pop"
+  },
+  "burst-new": {
+    "category": "Objects",
+    "tags": [
+      "burst",
+      "new",
+      "label",
+      "sale",
+      "badge",
+      "nuevo"
+    ],
+    "animation": "pulse"
   },
   "bus": {
     "category": "Places",
@@ -8443,6 +8504,19 @@
       "graph"
     ],
     "animation": "pulse"
+  },
+  "chart-scatter-3d": {
+    "category": "Interface",
+    "tags": [
+      "chart",
+      "scatter",
+      "3d",
+      "graph",
+      "data",
+      "axes",
+      "grafico"
+    ],
+    "animation": "pop"
   },
   "chart-scatter-bubble": {
     "category": "Interface",
@@ -13036,6 +13110,19 @@
     ],
     "animation": "slide"
   },
+  "conveyor-belt-arm": {
+    "category": "Technology",
+    "tags": [
+      "conveyor",
+      "belt",
+      "arm",
+      "factory",
+      "robot",
+      "automation",
+      "cinta"
+    ],
+    "animation": "nudge-right"
+  },
   "conveyor-belt-boxes": {
     "category": "Objects",
     "tags": [
@@ -14666,6 +14753,18 @@
     ],
     "animation": "float"
   },
+  "drone-front": {
+    "category": "Technology",
+    "tags": [
+      "drone",
+      "front",
+      "quadcopter",
+      "flying",
+      "camera",
+      "dron"
+    ],
+    "animation": "float"
+  },
   "droplet": {
     "category": "Weather",
     "tags": [
@@ -15513,6 +15612,19 @@
       "gotero"
     ],
     "animation": "drip"
+  },
+  "eye-dropper-full": {
+    "category": "Objects",
+    "tags": [
+      "eye",
+      "dropper",
+      "full",
+      "color",
+      "picker",
+      "pipette",
+      "gotero"
+    ],
+    "animation": "wiggle"
   },
   "eye-evil": {
     "category": "Religion",
@@ -17540,6 +17652,18 @@
     ],
     "animation": "nudge-right"
   },
+  "file-fragment": {
+    "category": "Files",
+    "tags": [
+      "file",
+      "fragment",
+      "partial",
+      "document",
+      "broken",
+      "archivo"
+    ],
+    "animation": "pop"
+  },
   "file-gif": {
     "category": "Files",
     "tags": [
@@ -19498,6 +19622,32 @@
     ],
     "animation": "pop"
   },
+  "gas-pump-left": {
+    "category": "Places",
+    "tags": [
+      "gas",
+      "pump",
+      "left",
+      "fuel",
+      "station",
+      "arrow",
+      "gasolina"
+    ],
+    "animation": "nudge-left"
+  },
+  "gas-pump-right": {
+    "category": "Places",
+    "tags": [
+      "gas",
+      "pump",
+      "right",
+      "fuel",
+      "station",
+      "arrow",
+      "gasolina"
+    ],
+    "animation": "nudge-right"
+  },
   "gas-pump-slash": {
     "category": "Places",
     "tags": [
@@ -19723,6 +19873,18 @@
     ],
     "animation": "spin"
   },
+  "gear-api": {
+    "category": "Technology",
+    "tags": [
+      "gear",
+      "api",
+      "settings",
+      "endpoint",
+      "code",
+      "engranaje"
+    ],
+    "animation": "spin"
+  },
   "gear-code": {
     "category": "Interface",
     "tags": [
@@ -19748,6 +19910,19 @@
       "settings",
       "cog",
       "options",
+      "engranaje"
+    ],
+    "animation": "spin"
+  },
+  "gear-complex-api": {
+    "category": "Technology",
+    "tags": [
+      "gear",
+      "complex",
+      "api",
+      "settings",
+      "endpoint",
+      "code",
       "engranaje"
     ],
     "animation": "spin"
@@ -20056,6 +20231,18 @@
     ],
     "animation": "pulse"
   },
+  "globe-www": {
+    "category": "Technology",
+    "tags": [
+      "globe",
+      "www",
+      "web",
+      "internet",
+      "site",
+      "mundo"
+    ],
+    "animation": "spin"
+  },
   "goal-net": {
     "category": "Objects",
     "tags": [
@@ -20134,6 +20321,18 @@
       "birrete"
     ],
     "animation": "pop"
+  },
+  "gramophone": {
+    "category": "Music & Audio",
+    "tags": [
+      "gramophone",
+      "record",
+      "player",
+      "vintage",
+      "music",
+      "gramofono"
+    ],
+    "animation": "swing"
   },
   "grapes": {
     "category": "Nature",
@@ -20552,6 +20751,19 @@
     ],
     "animation": "shake"
   },
+  "gun-squirt": {
+    "category": "Objects",
+    "tags": [
+      "gun",
+      "squirt",
+      "water",
+      "toy",
+      "pistol",
+      "pistola",
+      "agua"
+    ],
+    "animation": "wiggle"
+  },
   "h1": {
     "category": "Letters & Numbers",
     "tags": [
@@ -20631,6 +20843,19 @@
     ],
     "animation": "swing",
     "origin": "50% 100%"
+  },
+  "hammer-brush": {
+    "category": "Objects",
+    "tags": [
+      "hammer",
+      "brush",
+      "tools",
+      "build",
+      "paint",
+      "martillo",
+      "brocha"
+    ],
+    "animation": "wiggle"
   },
   "hammer-crash": {
     "category": "Objects",
@@ -22785,6 +23010,19 @@
     ],
     "animation": "wave"
   },
+  "house-turret": {
+    "category": "Places",
+    "tags": [
+      "house",
+      "turret",
+      "castle",
+      "tower",
+      "home",
+      "casa",
+      "torre"
+    ],
+    "animation": "bounce"
+  },
   "house-unlock": {
     "category": "Places",
     "tags": [
@@ -23727,6 +23965,17 @@
       "cerradura"
     ],
     "animation": "pop"
+  },
+  "keynote": {
+    "category": "Objects",
+    "tags": [
+      "keynote",
+      "podium",
+      "speech",
+      "lectern",
+      "atril"
+    ],
+    "animation": "bounce"
   },
   "kidneys": {
     "category": "Health",
@@ -25521,6 +25770,18 @@
     ],
     "animation": "pop"
   },
+  "luchador-mask": {
+    "category": "People",
+    "tags": [
+      "luchador",
+      "mask",
+      "wrestler",
+      "lucha",
+      "mexican",
+      "mascara"
+    ],
+    "animation": "shake"
+  },
   "luggage": {
     "category": "Objects",
     "tags": [
@@ -25762,6 +26023,19 @@
       "letter"
     ],
     "animation": "wave"
+  },
+  "mailbox-open-empty": {
+    "category": "Communication",
+    "tags": [
+      "mailbox",
+      "open",
+      "empty",
+      "mail",
+      "post",
+      "letter",
+      "buzon"
+    ],
+    "animation": "bounce"
   },
   "mailbox-open-letter": {
     "category": "Communication",
@@ -26025,6 +26299,17 @@
       "protection"
     ],
     "animation": "pop"
+  },
+  "mask-snorkel": {
+    "category": "Objects",
+    "tags": [
+      "mask",
+      "snorkel",
+      "diving",
+      "swim",
+      "sea"
+    ],
+    "animation": "float"
   },
   "mask-ventilator": {
     "category": "Health",
@@ -26918,6 +27203,17 @@
       "restar"
     ],
     "animation": "pulse"
+  },
+  "mistletoe": {
+    "category": "Nature",
+    "tags": [
+      "mistletoe",
+      "christmas",
+      "plant",
+      "kiss",
+      "muerdago"
+    ],
+    "animation": "swing"
   },
   "mitten": {
     "category": "Objects",
@@ -33668,6 +33964,18 @@
     ],
     "animation": "wobble"
   },
+  "sheet-plastic": {
+    "category": "Objects",
+    "tags": [
+      "sheet",
+      "plastic",
+      "cover",
+      "transparent",
+      "hoja",
+      "plastico"
+    ],
+    "animation": "float"
+  },
   "shekel-sign": {
     "category": "Letters & Numbers",
     "tags": [
@@ -37817,6 +38125,18 @@
       "trade"
     ],
     "animation": "pop"
+  },
+  "swatchbook": {
+    "category": "Objects",
+    "tags": [
+      "swatchbook",
+      "color",
+      "palette",
+      "samples",
+      "pantone",
+      "muestras"
+    ],
+    "animation": "wiggle"
   },
   "swedish-krona-sign": {
     "category": "Letters & Numbers",
