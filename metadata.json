@@ -229,6 +229,17 @@
     ],
     "animation": "spin-slow"
   },
+  "alicorn": {
+    "category": "Nature",
+    "tags": [
+      "alicorn",
+      "winged",
+      "unicorn",
+      "fantasy",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "alien": {
     "category": "People",
     "tags": [
@@ -2617,6 +2628,16 @@
     ],
     "animation": "star"
   },
+  "badger-honey": {
+    "category": "Nature",
+    "tags": [
+      "badger",
+      "honey",
+      "tejon",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "badminton": {
     "category": "Objects",
     "tags": [
@@ -3989,6 +4010,18 @@
     ],
     "animation": "wiggle"
   },
+  "bone-break": {
+    "category": "Health",
+    "tags": [
+      "bone",
+      "break",
+      "fracture",
+      "broken",
+      "hueso",
+      "roto"
+    ],
+    "animation": "shake"
+  },
   "book": {
     "category": "Objects",
     "tags": [
@@ -5152,6 +5185,18 @@
       "diagonal"
     ],
     "animation": "nudge-right"
+  },
+  "brain-circuit": {
+    "category": "Technology",
+    "tags": [
+      "brain",
+      "circuit",
+      "ai",
+      "artificial",
+      "intelligence",
+      "cerebro"
+    ],
+    "animation": "pulse"
   },
   "brake-warning": {
     "category": "Status",
@@ -14320,6 +14365,18 @@
     ],
     "animation": "spin"
   },
+  "dinosaur": {
+    "category": "Nature",
+    "tags": [
+      "dinosaur",
+      "jurassic",
+      "long",
+      "neck",
+      "dinosaurio",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "diploma": {
     "category": "Objects",
     "tags": [
@@ -14566,6 +14623,20 @@
     ],
     "animation": "wobble"
   },
+  "dog-leashed": {
+    "category": "Nature",
+    "tags": [
+      "dog",
+      "leashed",
+      "walk",
+      "pet",
+      "leash",
+      "perro",
+      "correa",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "dollar": {
     "category": "Objects",
     "tags": [
@@ -14725,6 +14796,16 @@
       "exportar"
     ],
     "animation": "nudge-down"
+  },
+  "dragon": {
+    "category": "Nature",
+    "tags": [
+      "dragon",
+      "fantasy",
+      "fire",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "draw-circle": {
     "category": "Interface",
@@ -15814,6 +15895,20 @@
     ],
     "animation": "pop"
   },
+  "face-clouds": {
+    "category": "People",
+    "tags": [
+      "face",
+      "clouds",
+      "emoji",
+      "expression",
+      "cara",
+      "foggy",
+      "dizzy",
+      "nubes"
+    ],
+    "animation": "pulse"
+  },
   "face-confounded": {
     "category": "People",
     "tags": [
@@ -15949,6 +16044,19 @@
       "emotion"
     ],
     "animation": "pop"
+  },
+  "face-explode": {
+    "category": "People",
+    "tags": [
+      "face",
+      "explode",
+      "emoji",
+      "mind",
+      "blown",
+      "expression",
+      "cara"
+    ],
+    "animation": "shake"
   },
   "face-expressionless": {
     "category": "People",
@@ -16669,6 +16777,21 @@
     ],
     "animation": "wobble"
   },
+  "face-saluting": {
+    "category": "People",
+    "tags": [
+      "face",
+      "saluting",
+      "emoji",
+      "expression",
+      "cara",
+      "salute",
+      "respect",
+      "saludo",
+      "militar"
+    ],
+    "animation": "pulse"
+  },
   "face-scream": {
     "category": "People",
     "tags": [
@@ -17026,6 +17149,20 @@
       "pañuelo"
     ],
     "animation": "float"
+  },
+  "face-tongue-money": {
+    "category": "People",
+    "tags": [
+      "face",
+      "tongue",
+      "money",
+      "emoji",
+      "rich",
+      "dollar",
+      "expression",
+      "cara"
+    ],
+    "animation": "pulse"
   },
   "face-tongue-sweat": {
     "category": "People",
@@ -21001,6 +21138,21 @@
     ],
     "animation": "nudge-left"
   },
+  "hand-back-point-ribbon": {
+    "category": "People",
+    "tags": [
+      "hand",
+      "back",
+      "point",
+      "ribbon",
+      "gesture",
+      "mano",
+      "reminder",
+      "finger",
+      "cinta"
+    ],
+    "animation": "wiggle"
+  },
   "hand-back-point-right": {
     "category": "Interface",
     "tags": [
@@ -21141,6 +21293,20 @@
     ],
     "animation": "drip"
   },
+  "hand-holding-hand": {
+    "category": "People",
+    "tags": [
+      "hand",
+      "holding",
+      "gesture",
+      "mano",
+      "care",
+      "help",
+      "support",
+      "ayuda"
+    ],
+    "animation": "wiggle"
+  },
   "hand-holding-heart": {
     "category": "People",
     "tags": [
@@ -21226,6 +21392,19 @@
       "cuernos"
     ],
     "animation": "shake"
+  },
+  "hand-lizard": {
+    "category": "People",
+    "tags": [
+      "hand",
+      "lizard",
+      "gesture",
+      "mano",
+      "rock",
+      "paper",
+      "game"
+    ],
+    "animation": "wiggle"
   },
   "hand-love": {
     "category": "People",
@@ -21352,6 +21531,20 @@
     ],
     "animation": "wiggle"
   },
+  "hand-shaka": {
+    "category": "People",
+    "tags": [
+      "hand",
+      "shaka",
+      "gesture",
+      "mano",
+      "hang",
+      "loose",
+      "surf",
+      "call"
+    ],
+    "animation": "wiggle"
+  },
   "hand-sparkles": {
     "category": "Interface",
     "tags": [
@@ -21398,6 +21591,51 @@
       "esposas"
     ],
     "animation": "swing"
+  },
+  "hands": {
+    "category": "People",
+    "tags": [
+      "hands",
+      "hand",
+      "gesture",
+      "mano",
+      "sign",
+      "language",
+      "manos"
+    ],
+    "animation": "wiggle"
+  },
+  "hands-asl-interpreting": {
+    "category": "People",
+    "tags": [
+      "hands",
+      "asl",
+      "interpreting",
+      "hand",
+      "gesture",
+      "mano",
+      "sign",
+      "language",
+      "deaf",
+      "interpreter",
+      "senas"
+    ],
+    "animation": "wiggle"
+  },
+  "hands-bound": {
+    "category": "People",
+    "tags": [
+      "hands",
+      "bound",
+      "hand",
+      "gesture",
+      "mano",
+      "tied",
+      "captive",
+      "prisoner",
+      "atadas"
+    ],
+    "animation": "wiggle"
   },
   "hands-bubbles": {
     "category": "People",
@@ -21528,6 +21766,21 @@
       "partnership"
     ],
     "animation": "shake"
+  },
+  "handshake-angle": {
+    "category": "People",
+    "tags": [
+      "handshake",
+      "angle",
+      "hand",
+      "gesture",
+      "mano",
+      "help",
+      "deal",
+      "support",
+      "apoyo"
+    ],
+    "animation": "wiggle"
   },
   "handshake-slash": {
     "category": "People",
@@ -22502,6 +22755,19 @@
     ],
     "animation": "rock"
   },
+  "horse-saddle": {
+    "category": "Nature",
+    "tags": [
+      "horse",
+      "saddle",
+      "ride",
+      "riding",
+      "silla",
+      "caballo",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "horseshoe": {
     "category": "Objects",
     "tags": [
@@ -23166,6 +23432,18 @@
       "huracan"
     ],
     "animation": "spin"
+  },
+  "hydra": {
+    "category": "Nature",
+    "tags": [
+      "hydra",
+      "monster",
+      "heads",
+      "serpent",
+      "hidra",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "hyphen": {
     "category": "Letters & Numbers",
@@ -25479,6 +25757,17 @@
     ],
     "animation": "wave-dots"
   },
+  "lobster": {
+    "category": "Nature",
+    "tags": [
+      "lobster",
+      "sea",
+      "food",
+      "langosta",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "location-arrow": {
     "category": "Places",
     "tags": [
@@ -25784,6 +26073,17 @@
       "libre"
     ],
     "animation": "wiggle"
+  },
+  "locust": {
+    "category": "Nature",
+    "tags": [
+      "locust",
+      "insect",
+      "grasshopper",
+      "langosta",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "log-in": {
     "category": "Arrows",
@@ -26458,6 +26758,16 @@
     ],
     "animation": "swing",
     "origin": "50% 0%"
+  },
+  "meerkat": {
+    "category": "Nature",
+    "tags": [
+      "meerkat",
+      "standing",
+      "suricata",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "megaphone": {
     "category": "Communication",
@@ -29052,6 +29362,16 @@
     ],
     "animation": "pop"
   },
+  "opossum": {
+    "category": "Nature",
+    "tags": [
+      "opossum",
+      "possum",
+      "zarigueya",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "option": {
     "category": "Technology",
     "tags": [
@@ -29073,6 +29393,17 @@
       "decoration"
     ],
     "animation": "swing"
+  },
+  "otter": {
+    "category": "Nature",
+    "tags": [
+      "otter",
+      "swim",
+      "water",
+      "nutria",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "outdent": {
     "category": "Interface",
@@ -29697,6 +30028,18 @@
       "display",
       "museum",
       "stand"
+    ],
+    "animation": "bounce"
+  },
+  "pegasus": {
+    "category": "Nature",
+    "tags": [
+      "pegasus",
+      "winged",
+      "horse",
+      "fantasy",
+      "pegaso",
+      "animal"
     ],
     "animation": "bounce"
   },
@@ -32719,6 +33062,28 @@
       "animal",
       "easter",
       "conejo"
+    ],
+    "animation": "bounce"
+  },
+  "rabbit-running": {
+    "category": "Nature",
+    "tags": [
+      "rabbit",
+      "running",
+      "fast",
+      "bunny",
+      "conejo",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
+  "raccoon": {
+    "category": "Nature",
+    "tags": [
+      "raccoon",
+      "trash",
+      "mapache",
+      "animal"
     ],
     "animation": "bounce"
   },
@@ -38299,6 +38664,16 @@
     ],
     "animation": "float"
   },
+  "squirrel": {
+    "category": "Nature",
+    "tags": [
+      "squirrel",
+      "nut",
+      "ardilla",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "stadium": {
     "category": "Places",
     "tags": [
@@ -39099,6 +39474,17 @@
       "jeringa"
     ],
     "animation": "wiggle"
+  },
+  "t-rex": {
+    "category": "Nature",
+    "tags": [
+      "rex",
+      "dinosaur",
+      "jurassic",
+      "dinosaurio",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "table": {
     "category": "Interface",
@@ -41932,6 +42318,17 @@
     ],
     "animation": "swing"
   },
+  "turkey": {
+    "category": "Nature",
+    "tags": [
+      "turkey",
+      "thanksgiving",
+      "bird",
+      "pavo",
+      "animal"
+    ],
+    "animation": "bounce"
+  },
   "turkish-lira-sign": {
     "category": "Letters & Numbers",
     "tags": [
@@ -42092,6 +42489,17 @@
       "deshacer"
     ],
     "animation": "nudge-left"
+  },
+  "unicorn": {
+    "category": "Nature",
+    "tags": [
+      "unicorn",
+      "fantasy",
+      "horse",
+      "unicornio",
+      "animal"
+    ],
+    "animation": "bounce"
   },
   "unicycle": {
     "category": "Objects",
@@ -44430,6 +44838,19 @@
       "ruedas"
     ],
     "animation": "drive"
+  },
+  "wheelchair-move": {
+    "category": "Health",
+    "tags": [
+      "wheelchair",
+      "move",
+      "accessibility",
+      "sport",
+      "disabled",
+      "silla",
+      "ruedas"
+    ],
+    "animation": "nudge-right"
   },
   "whiskey-glass": {
     "category": "Objects",
