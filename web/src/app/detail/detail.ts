@@ -18,7 +18,7 @@ export class Detalle {
   /** Cómo usar la animación de este ícono (React y CSS). */
   protected readonly codigoAnimacion = computed(() => {
     const i = this.icono();
-    const p = i.nombre.split("-").map((x) => x[0].toUpperCase() + x.slice(1)).join("");
+    const p = (/^[0-9]|^function$/.test(i.nombre) ? "Icon" : "") + i.nombre.split("-").map((x) => x[0].toUpperCase() + x.slice(1)).join("");
     return `import 'fontfine/animations.css';
 
 // React

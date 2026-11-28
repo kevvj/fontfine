@@ -13,7 +13,9 @@ const cuerpo = (archivo) => {
 };
 
 const nombres = readdirSync(join(raiz, "svg", "line")).filter((f) => f.endsWith(".svg")).map((f) => f.slice(0, -4)).sort();
-const pascal = (n) => n.split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join("");
+// Nombres que no sirven como identificador (empiezan por número o son palabra reservada): prefijo Icon.
+const reservadas = new Set("function import export delete default new return switch case class const enum if else for while do in this typeof void with yield let static package try catch throw var null true false super break continue extends instanceof".split(" "));
+const pascal = (n) => (/^[0-9]/.test(n) || reservadas.has(n) ? "Icon" : "") + n.split("-").map((p) => p[0].toUpperCase() + p.slice(1)).join("");
 const camel = (n) => { const p = pascal(n); return p[0].toLowerCase() + p.slice(1); };
 
 const src = join(raiz, "package", "src");
