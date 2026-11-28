@@ -4,7 +4,7 @@ The goal is to cover the icon concepts people commonly need in apps and websites
 
 Each icon needs line, solid and duotone versions plus metadata. Work goes in reviewed batches of about 100.
 
-**Progress: 3589 / 3779**
+**Progress: 3769 / 3779**
 
 The first part is grouped by category. The **Extended** part comes after, in alphabetical order.
 
@@ -49,7 +49,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] 8 (as `number-8`)
 - [x] 9 (as `number-9`)
 
-## Accessibility (19/23)
+## Accessibility (23/23)
 
 - [x] address-card
 - [x] audio-description
@@ -63,9 +63,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] eye
 - [x] eye-low-vision
 - [x] fingerprint
-- [ ] hands
-- [ ] hands-asl-interpreting
-- [ ] handshake-angle
+- [x] hands
+- [x] hands-asl-interpreting
+- [x] handshake-angle
 - [x] person-cane
 - [x] person-walking-with-cane
 - [x] phone-volume
@@ -73,7 +73,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] tty
 - [x] universal-access
 - [x] wheelchair
-- [ ] wheelchair-move
+- [x] wheelchair-move
 
 ## Alert (9/9)
 
@@ -92,7 +92,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] circle-h
 - [x] square-h
 
-## Animals (22/25)
+## Animals (25/25)
 
 - [x] bugs
 - [x] cat
@@ -100,7 +100,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] crow
 - [x] dog
 - [x] dove
-- [ ] dragon
+- [x] dragon
 - [x] feather
 - [x] feather-pointed
 - [x] fish
@@ -110,9 +110,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] horse
 - [x] horse-head
 - [x] kiwi-bird
-- [ ] locust
+- [x] locust
 - [x] mosquito
-- [ ] otter
+- [x] otter
 - [x] paw
 - [x] shield-cat
 - [x] shield-dog
@@ -120,7 +120,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] spider
 - [x] worm
 
-## Arrows (118/119)
+## Arrows (119/119)
 
 - [x] angle-down (as `chevron-down`)
 - [x] angle-left (as `chevron-left`)
@@ -175,7 +175,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] arrows-to-dot
 - [x] arrows-to-eye
 - [x] arrows-turn-right
-- [ ] arrows-turn-to-dots
+- [x] arrows-turn-to-dots
 - [x] arrows-up-down
 - [x] arrows-up-down-left-right
 - [x] arrows-up-to-line
@@ -265,7 +265,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] user-astronaut
 - [x] virgo
 
-## Automotive (28/29)
+## Automotive (29/29)
 
 - [x] bus
 - [x] bus-side
@@ -291,13 +291,13 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] trailer
 - [x] truck
 - [x] truck-field
-- [ ] truck-field-un
+- [x] truck-field-un
 - [x] truck-medical
 - [x] truck-monster
 - [x] truck-pickup
 - [x] van-shuttle
 
-## Buildings (72/74)
+## Buildings (74/74)
 
 - [x] archway
 - [x] arrow-right-to-city
@@ -309,9 +309,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] building-columns
 - [x] building-flag
 - [x] building-lock
-- [ ] building-ngo
+- [x] building-ngo
 - [x] building-shield
-- [ ] building-un
+- [x] building-un
 - [x] building-user
 - [x] building-wheat
 - [x] campground
@@ -492,14 +492,14 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] toilet-paper
 - [x] tree
 
-## Charity (15/16)
+## Charity (16/16)
 
 - [x] circle-dollar-to-slot
 - [x] dollar-sign
 - [x] gift
 - [x] hand-holding-dollar
 - [x] hand-holding-droplet
-- [ ] hand-holding-hand
+- [x] hand-holding-hand
 - [x] hand-holding-heart
 - [x] hands-holding-child
 - [x] hands-holding-circle
@@ -526,7 +526,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hexagon-nodes
 - [x] hexagon-nodes-bolt
 
-## Childhood (19/21)
+## Childhood (21/21)
 
 - [x] apple-whole
 - [x] baby
@@ -535,7 +535,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] bath
 - [x] child
 - [x] child-dress
-- [ ] child-reaching
+- [x] child-reaching
 - [x] children
 - [x] cookie
 - [x] cookie-bite
@@ -544,17 +544,17 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] ice-cream
 - [x] mitten
 - [x] person-biking
-- [ ] person-breastfeeding
+- [x] person-breastfeeding
 - [x] puzzle-piece
 - [x] robot
 - [x] shapes
 - [x] snowman
 
-## Clothing + Fashion (8/9)
+## Clothing + Fashion (9/9)
 
 - [x] graduation-cap
 - [x] hat-cowboy
-- [ ] hat-cowboy-side
+- [x] hat-cowboy-side
 - [x] hat-wizard
 - [x] shirt
 - [x] shoe-prints
@@ -651,7 +651,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] tower-broadcast
 - [x] wifi
 
-## Construction (22/23)
+## Construction (23/23)
 
 - [x] arrow-up-from-ground-water
 - [x] bore-hole
@@ -671,13 +671,13 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] ruler-vertical
 - [x] screwdriver
 - [x] screwdriver-wrench
-- [ ] sheet-plastic
+- [x] sheet-plastic
 - [x] toolbox
 - [x] trowel
 - [x] trowel-bricks
 - [x] wrench
 
-## Design (24/25)
+## Design (25/25)
 
 - [x] bezier-curve
 - [x] clone
@@ -701,7 +701,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] splotch
 - [x] spray-can
 - [x] stamp
-- [ ] swatchbook
+- [x] swatchbook
 - [x] wand-magic
 - [x] wand-magic-sparkles
 
@@ -730,26 +730,26 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] tachograph-digital
 - [x] tv
 
-## Disaster + Crisis (22/28)
+## Disaster + Crisis (28/28)
 
-- [ ] biohazard
+- [x] biohazard
 - [x] burst
-- [ ] child-combatant
+- [x] child-combatant
 - [x] cloud-bolt
 - [x] cloud-showers-heavy
 - [x] cloud-showers-water
-- [ ] helmet-un
+- [x] helmet-un
 - [x] hill-avalanche
 - [x] hill-rockslide
 - [x] house-flood-water
 - [x] house-flood-water-circle-arrow-right
 - [x] house-tsunami
 - [x] hurricane
-- [ ] person-drowning
-- [ ] person-rifle
+- [x] person-drowning
+- [x] person-rifle
 - [x] person-walking-arrow-loop-left
 - [x] person-walking-arrow-right
-- [ ] person-walking-dashed-line-arrow-right
+- [x] person-walking-dashed-line-arrow-right
 - [x] plant-wilt
 - [x] snowflake
 - [x] sun-plant-wilt
@@ -858,7 +858,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] sun
 - [x] water
 
-## Files (23/24)
+## Files (24/24)
 
 - [x] file-arrow-down
 - [x] file-arrow-up
@@ -871,7 +871,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] file-csv
 - [x] file-excel
 - [x] file-export
-- [ ] file-fragment
+- [x] file-fragment
 - [x] file-half-dashed
 - [x] file-image
 - [x] file-import
@@ -987,14 +987,14 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] mask
 - [x] skull
 
-## Hands (22/24)
+## Hands (24/24)
 
 - [x] hand
 - [x] hand-back-fist
 - [x] hand-dots
 - [x] hand-holding
 - [x] hand-holding-medical
-- [ ] hand-lizard
+- [x] hand-lizard
 - [x] hand-middle-finger
 - [x] hand-peace
 - [x] hand-point-down
@@ -1005,7 +1005,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hand-scissors
 - [x] hand-sparkles
 - [x] hand-spock
-- [ ] hands-bound
+- [x] hands-bound
 - [x] hands-bubbles
 - [x] hands-clapping
 - [x] hands-holding
@@ -1045,7 +1045,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] toilet-paper-slash
 - [x] utensils (as `fork-knife`)
 
-## Humanitarian (106/114)
+## Humanitarian (114/114)
 
 - [x] anchor
 - [x] anchor-circle-check
@@ -1092,8 +1092,8 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] people-arrows
 - [x] people-group
 - [x] people-line
-- [ ] people-pulling
-- [ ] people-robbery
+- [x] people-pulling
+- [x] people-robbery
 - [x] person
 - [x] person-arrow-down-to-line
 - [x] person-arrow-up-from-line
@@ -1107,12 +1107,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] person-dress
 - [x] person-dress-burst
 - [x] person-falling
-- [ ] person-falling-burst
-- [ ] person-harassing
-- [ ] person-military-pointing
-- [ ] person-military-rifle
-- [ ] person-military-to-person
-- [ ] person-pregnant
+- [x] person-falling-burst
+- [x] person-harassing
+- [x] person-military-pointing
+- [x] person-military-rifle
+- [x] person-military-to-person
+- [x] person-pregnant
 - [x] person-rays
 - [x] person-through-window
 - [x] person-walking
@@ -1277,16 +1277,16 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] volume-off
 - [x] volume-xmark (as `volume-off`)
 
-## Medical + Health (44/48)
+## Medical + Health (48/48)
 
 - [x] bacteria
 - [x] ban-smoking
 - [x] bed-pulse
-- [ ] bong
+- [x] bong
 - [x] book-medical
 - [x] brain
 - [x] briefcase-medical
-- [ ] cannabis
+- [x] cannabis
 - [x] capsules
 - [x] crutch
 - [x] disease
@@ -1299,13 +1299,13 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] head-side-mask
 - [x] head-side-virus
 - [x] id-card-clip
-- [ ] joint
+- [x] joint
 - [x] laptop-medical
 - [x] lungs-virus
 - [x] mortar-pestle
 - [x] notes-medical
 - [x] pager
-- [ ] person-dots-from-line
+- [x] person-dots-from-line
 - [x] prescription
 - [x] prescription-bottle
 - [x] prescription-bottle-medical
@@ -1374,13 +1374,13 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] won-sign
 - [x] yen-sign
 
-## Moving (5/6)
+## Moving (6/6)
 
 - [x] box-open
 - [x] people-carry-box
 - [x] sign-hanging
 - [x] tape
-- [ ] truck-moving
+- [x] truck-moving
 - [x] truck-ramp-box
 
 ## Music + Audio (4/4)
@@ -1404,13 +1404,13 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] image-portrait
 - [x] panorama
 
-## Political (3/5)
+## Political (5/5)
 
 - [x] check-to-slot
-- [ ] democrat
+- [x] democrat
 - [x] flag-usa
 - [x] person-booth
-- [ ] republican
+- [x] republican
 
 ## Punctuation + Symbols (3/3)
 
@@ -1418,7 +1418,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hashtag
 - [x] section
 
-## Religion (14/20)
+## Religion (18/20)
 
 - [x] ankh
 - [x] bahai
@@ -1431,12 +1431,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hamsa
 - [x] hanukiah
 - [ ] jedi
-- [ ] khanda
-- [ ] om
+- [x] khanda
+- [x] om
 - [x] peace
-- [ ] person-praying
+- [x] person-praying
 - [x] scroll-torah
-- [ ] spaghetti-monster-flying
+- [x] spaghetti-monster-flying
 - [x] star-and-crescent
 - [x] star-of-david
 - [x] yin-yang
@@ -1494,12 +1494,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] slash
 - [x] spinner
 
-## Sports + Fitness (17/20)
+## Sports + Fitness (20/20)
 
 - [x] baseball
 - [x] basketball
 - [x] bowling-ball
-- [ ] broom-ball
+- [x] broom-ball
 - [x] dumbbell
 - [x] football
 - [x] futbol
@@ -1507,10 +1507,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hockey-puck
 - [x] medal
 - [x] person-running
-- [ ] person-skating
+- [x] person-skating
 - [x] person-skiing
 - [x] person-skiing-nordic (as `person-skiing`)
-- [ ] person-snowboarding
+- [x] person-snowboarding
 - [x] spa
 - [x] stopwatch-20
 - [x] table-tennis-paddle-ball
@@ -1626,16 +1626,16 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] temperature-quarter
 - [x] temperature-three-quarters
 
-## Writing (0/1)
+## Writing (1/1)
 
-- [ ] blog
+- [x] blog
 
-## Extended: 0-9 (1/2)
+## Extended: 0-9 (2/2)
 
 - [x] 00
-- [ ] 360-degrees
+- [x] 360-degrees
 
-## Extended: A (122/127)
+## Extended: A (127/127)
 
 - [x] abacus
 - [x] accent-grave
@@ -1643,7 +1643,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] aeropress
 - [x] air-conditioner
 - [x] airplay
-- [ ] airplay-audio
+- [x] airplay-audio
 - [x] alarm-exclamation
 - [x] alarm-minus
 - [x] alarm-plus
@@ -1652,9 +1652,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] album-circle-plus
 - [x] album-circle-user
 - [x] album-collection
-- [ ] album-collection-circle-plus
-- [ ] album-collection-circle-user
-- [ ] alicorn
+- [x] album-collection-circle-plus
+- [x] album-collection-circle-user
+- [x] alicorn
 - [x] alien
 - [x] alien-8bit
 - [x] align-slash
@@ -1662,7 +1662,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] alt
 - [x] amp-guitar
 - [x] ampersand
-- [ ] angel
+- [x] angel
 - [x] angle
 - [x] angle-90
 - [x] angles-up-down
@@ -1765,7 +1765,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] axe
 - [x] axe-battle
 
-## Extended: B (179/187)
+## Extended: B (187/187)
 
 - [x] backpack
 - [x] badge
@@ -1773,7 +1773,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] badge-dollar
 - [x] badge-percent
 - [x] badge-sheriff
-- [ ] badger-honey
+- [x] badger-honey
 - [x] badminton
 - [x] bag-seedling
 - [x] bag-shopping-minus
@@ -1849,7 +1849,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] blueberries
 - [x] bolt-auto
 - [x] bolt-slash
-- [ ] bone-break
+- [x] bone-break
 - [x] book-arrow-right
 - [x] book-arrow-up
 - [x] book-blank
@@ -1858,7 +1858,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] book-copy
 - [x] book-font
 - [x] book-heart
-- [ ] book-open-cover
+- [x] book-open-cover
 - [x] book-open-lines
 - [x] book-section
 - [x] book-sparkles
@@ -1882,7 +1882,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] border-right
 - [x] border-top
 - [x] bottle-baby
-- [ ] bow-archery
+- [x] bow-archery
 - [x] bow-arrow
 - [x] bowl-chopsticks
 - [x] bowl-chopsticks-noodles
@@ -1905,7 +1905,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] box-isometric (as `box`)
 - [x] box-isometric-tape
 - [x] box-magnifying-glass
-- [ ] box-open-full
+- [x] box-open-full
 - [x] box-taped
 - [x] boxing-glove
 - [x] bra
@@ -1919,7 +1919,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] brackets-round
 - [x] brackets-square
 - [x] brain-arrow-curved-right
-- [ ] brain-circuit
+- [x] brain-circuit
 - [x] brake-warning
 - [x] bread-loaf
 - [x] bread-slice-butter
@@ -1942,20 +1942,20 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] bullseye-arrow
 - [x] bullseye-pointer
 - [x] buoy
-- [ ] buoy-mooring
+- [x] buoy-mooring
 - [x] burger-cheese
 - [x] burger-fries
 - [x] burger-glass
 - [x] burger-lettuce
 - [x] burger-soda
 - [x] burrito
-- [ ] burst-new
+- [x] burst-new
 - [x] bus-school
 - [x] bus-stop
 - [x] butter
 - [x] butterfly
 
-## Extended: C (418/423)
+## Extended: C (423/423)
 
 - [x] cabin
 - [x] cabinet-filing
@@ -1999,11 +1999,11 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] candy-bar
 - [x] candy-corn
 - [x] cannon
-- [ ] canoe-person
+- [x] canoe-person
 - [x] capsule
 - [x] car-bolt
 - [x] car-building
-- [ ] car-bump
+- [x] car-bump
 - [x] car-bus
 - [x] car-circle-bolt
 - [x] car-garage
@@ -2065,7 +2065,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] chart-pyramid
 - [x] chart-radar
 - [x] chart-scatter
-- [ ] chart-scatter-3d
+- [x] chart-scatter-3d
 - [x] chart-scatter-bubble
 - [x] chart-simple-horizontal
 - [x] chart-sine
@@ -2151,7 +2151,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] circle-florin
 - [x] circle-franc
 - [x] circle-g
-- [ ] circle-gf
+- [x] circle-gf
 - [x] circle-guarani
 - [x] circle-half
 - [x] circle-half-horizontal
@@ -2353,7 +2353,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] computer-speaker
 - [x] container-storage
 - [x] conveyor-belt
-- [ ] conveyor-belt-arm
+- [x] conveyor-belt-arm
 - [x] conveyor-belt-boxes
 - [x] conveyor-belt-empty
 - [x] corn
@@ -2381,7 +2381,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] currency-sign
 - [x] custard
 
-## Extended: D (75/78)
+## Extended: D (78/78)
 
 - [x] dagger
 - [x] danish-krone-sign
@@ -2415,7 +2415,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] dice-d12
 - [x] dice-d4
 - [x] dice-d8
-- [ ] dinosaur
+- [x] dinosaur
 - [x] diploma
 - [x] direction-left-right
 - [x] direction-up-down
@@ -2431,7 +2431,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] distribute-spacing-vertical
 - [x] ditto
 - [x] do-not-enter
-- [ ] dog-leashed
+- [x] dog-leashed
 - [x] dolly-empty
 - [x] dolphin
 - [x] donut
@@ -2453,7 +2453,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] dress
 - [x] dresser
 - [x] drone
-- [ ] drone-front
+- [x] drone-front
 - [x] droplet-degree
 - [x] droplet-percent
 - [x] droplet-plus
@@ -2462,7 +2462,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] dryer-heat
 - [x] duck
 
-## Extended: E (27/29)
+## Extended: E (29/29)
 
 - [x] ear
 - [x] ear-circle-checkmark
@@ -2489,12 +2489,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] excavator
 - [x] expand-wide
 - [x] eye-closed
-- [ ] eye-dropper-full
-- [ ] eye-dropper-half
+- [x] eye-dropper-full
+- [x] eye-dropper-half
 - [x] eye-evil
 - [x] eyes
 
-## Extended: F (192/198)
+## Extended: F (197/198)
 
 - [x] face-angry-horns
 - [x] face-anguished
@@ -2502,7 +2502,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] face-astonished
 - [x] face-awesome
 - [x] face-beam-hand-over-mouth
-- [ ] face-clouds
+- [x] face-clouds
 - [x] face-confounded
 - [x] face-confused
 - [x] face-cowboy-hat
@@ -2513,7 +2513,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] face-downcast-sweat
 - [x] face-drooling
 - [x] face-exhaling
-- [ ] face-explode
+- [x] face-explode
 - [x] face-expressionless
 - [x] face-eyes-xmarks
 - [x] face-fearful
@@ -2541,7 +2541,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] face-raised-eyebrow
 - [x] face-relieved
 - [x] face-sad-sweat
-- [ ] face-saluting
+- [x] face-saluting
 - [x] face-scream
 - [x] face-shaking
 - [x] face-shaking-horizontal
@@ -2565,7 +2565,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] face-thermometer
 - [x] face-thinking
 - [x] face-tissue
-- [ ] face-tongue-money
+- [x] face-tongue-money
 - [x] face-tongue-sweat
 - [x] face-unamused
 - [x] face-viewfinder
@@ -2686,7 +2686,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] fondue-pot
 - [x] font-case
 - [x] foot-wing
-- [ ] football-helmet
+- [x] football-helmet
 - [x] fork
 - [x] fork-knife
 - [x] forklift
@@ -2695,22 +2695,22 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] french-fries
 - [x] function
 
-## Extended: G (64/72)
+## Extended: G (72/72)
 
 - [x] galaxy
 - [x] gallery-thumbnails
 - [x] game-board
 - [x] game-board-simple
 - [x] game-console-handheld
-- [ ] game-console-handheld-crank
+- [x] game-console-handheld-crank
 - [x] gamepad-modern
 - [x] garage
 - [x] garage-car
 - [x] garage-empty
 - [x] garage-open
 - [x] garlic
-- [ ] gas-pump-left
-- [ ] gas-pump-right
+- [x] gas-pump-left
+- [x] gas-pump-right
 - [x] gas-pump-slash
 - [x] gauge-circle-bolt
 - [x] gauge-circle-minus
@@ -2721,10 +2721,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] gauge-simple-low
 - [x] gauge-simple-max
 - [x] gauge-simple-min
-- [ ] gear-api
+- [x] gear-api
 - [x] gear-code
 - [x] gear-complex
-- [ ] gear-complex-api
+- [x] gear-complex-api
 - [x] gear-complex-code
 - [x] gif
 - [x] gift-card
@@ -2738,12 +2738,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] globe-snow
 - [x] globe-stand
 - [x] globe-wifi
-- [ ] globe-www
+- [x] globe-www
 - [x] goal-net
 - [x] golf-club
 - [x] golf-flag-hole
 - [x] gpu
-- [ ] gramophone
+- [x] gramophone
 - [x] grapes
 - [x] grate
 - [x] grate-droplet
@@ -2768,9 +2768,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] guitar-electric
 - [x] guitars
 - [x] gun-slash
-- [ ] gun-squirt
+- [x] gun-squirt
 
-## Extended: H (86/93)
+## Extended: H (93/93)
 
 - [x] h1
 - [x] h2
@@ -2778,12 +2778,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] h4
 - [x] h5
 - [x] h6
-- [ ] hammer-brush
+- [x] hammer-brush
 - [x] hammer-crash
 - [x] hammer-war
 - [x] hand-back-point-down
 - [x] hand-back-point-left
-- [ ] hand-back-point-ribbon
+- [x] hand-back-point-ribbon
 - [x] hand-back-point-right
 - [x] hand-back-point-up
 - [x] hand-fingers-crossed
@@ -2797,7 +2797,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hand-horns
 - [x] hand-love
 - [x] hand-point-ribbon
-- [ ] hand-shaka
+- [x] hand-shaka
 - [x] hand-wave
 - [x] hands-holding-diamond
 - [x] hands-holding-dollar
@@ -2831,7 +2831,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] hexagon-image
 - [x] hexagon-minus
 - [x] hexagon-plus
-- [ ] hexagon-vertical-nft
+- [x] hexagon-vertical-nft
 - [x] hexagon-xmark
 - [x] high-definition
 - [x] highlighter-line
@@ -2842,7 +2842,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] honey-pot
 - [x] hood-cloak
 - [x] horizontal-rule
-- [ ] horse-saddle
+- [x] horse-saddle
 - [x] horseshoe
 - [x] hose
 - [x] hose-reel
@@ -2858,12 +2858,12 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] house-person-leave
 - [x] house-person-return
 - [x] house-tree
-- [ ] house-turret
+- [x] house-turret
 - [x] house-unlock
 - [x] house-water
 - [x] house-window
 - [x] hundred-points
-- [ ] hydra
+- [x] hydra
 - [x] hyphen
 
 ## Extended: I (28/28)
@@ -2906,7 +2906,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] jug
 - [x] jug-bottle
 
-## Extended: K (15/16)
+## Extended: K (16/16)
 
 - [x] kayak
 - [x] kazoo
@@ -2918,14 +2918,14 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] keyboard-brightness-low
 - [x] keyboard-down
 - [x] keyboard-left
-- [ ] keynote
+- [x] keynote
 - [x] kidneys
 - [x] kite
 - [x] kiwi-fruit
 - [x] knife
 - [x] knife-kitchen
 
-## Extended: L (81/83)
+## Extended: L (83/83)
 
 - [x] label
 - [x] lacrosse-stick
@@ -2988,7 +2988,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] list-timeline
 - [x] list-tree
 - [x] loader
-- [ ] lobster
+- [x] lobster
 - [x] location-arrow-slash
 - [x] location-arrow-up
 - [x] location-check
@@ -3008,10 +3008,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] lock-keyhole-open
 - [x] lollipop
 - [x] loveseat
-- [ ] luchador-mask
+- [x] luchador-mask
 - [x] lychee
 
-## Extended: M (106/111)
+## Extended: M (111/111)
 
 - [x] mace
 - [x] magnifying-glass-arrows-rotate
@@ -3020,15 +3020,15 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] magnifying-glass-waveform
 - [x] mailbox
 - [x] mailbox-flag-up
-- [ ] mailbox-open-empty
+- [x] mailbox-open-empty
 - [x] mailbox-open-letter
 - [x] malaysian-ringgit-sign
 - [x] mandolin
 - [x] mango
 - [x] manhole
-- [ ] mask-snorkel
+- [x] mask-snorkel
 - [x] meat
-- [ ] meerkat
+- [x] meerkat
 - [x] megaphone
 - [x] melon
 - [x] melon-slice
@@ -3080,7 +3080,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] microphone-stand
 - [x] microwave
 - [x] midi
-- [ ] mistletoe
+- [x] mistletoe
 - [x] mobile-arrow-down
 - [x] mobile-notch
 - [x] mobile-rotate
@@ -3112,7 +3112,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] moon-waxing-gibbous
 - [x] moped
 - [x] mountains
-- [ ] mouse-field
+- [x] mouse-field
 - [x] mp3-player
 - [x] mug
 - [x] mug-marshmallows
@@ -3145,7 +3145,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] notes
 - [x] notes-sticky
 
-## Extended: O (34/35)
+## Extended: O (35/35)
 
 - [x] oar
 - [x] oars
@@ -3175,7 +3175,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] omega
 - [x] onion
 - [x] open-captioning
-- [ ] opossum
+- [x] opossum
 - [x] option
 - [x] ornament
 - [x] outlet
@@ -3183,7 +3183,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] overline
 - [x] owl
 
-## Extended: P (119/152)
+## Extended: P (152/152)
 
 - [x] padel
 - [x] padel-ball
@@ -3199,8 +3199,8 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] pan-food
 - [x] pan-frying
 - [x] pancakes
-- [ ] panel-ews
-- [ ] panel-fire
+- [x] panel-ews
+- [x] panel-fire
 - [x] panties
 - [x] pants
 - [x] pants-straight
@@ -3217,11 +3217,11 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] peapod
 - [x] pear
 - [x] pedestal
-- [ ] pegasus
+- [x] pegasus
 - [x] pen-circle
 - [x] pen-clip-slash
 - [x] pen-fancy-slash
-- [ ] pen-field
+- [x] pen-field
 - [x] pen-line
 - [x] pen-nib-slash
 - [x] pen-paintbrush
@@ -3242,34 +3242,34 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] person-basketball
 - [x] person-biking-mountain
 - [x] person-carry-box
-- [ ] person-carry-empty
-- [ ] person-dolly
-- [ ] person-dolly-empty
-- [ ] person-dress-fairy
+- [x] person-carry-empty
+- [x] person-dolly
+- [x] person-dolly-empty
+- [x] person-dress-fairy
 - [x] person-dress-simple
-- [ ] person-fairy
-- [ ] person-from-portal
-- [ ] person-golfing
-- [ ] person-limbs-wide
-- [ ] person-meditating
-- [ ] person-pinball
+- [x] person-fairy
+- [x] person-from-portal
+- [x] person-golfing
+- [x] person-limbs-wide
+- [x] person-meditating
+- [x] person-pinball
 - [x] person-running-fast
-- [ ] person-seat
-- [ ] person-seat-reclined
-- [ ] person-seat-window
+- [x] person-seat
+- [x] person-seat-reclined
+- [x] person-seat-window
 - [x] person-sign
 - [x] person-simple
-- [ ] person-ski-jumping
-- [ ] person-ski-lift
-- [ ] person-sledding
-- [ ] person-snowmobiling
+- [x] person-ski-jumping
+- [x] person-ski-lift
+- [x] person-sledding
+- [x] person-snowmobiling
 - [x] person-soccer
 - [x] person-swimming-pool
 - [x] person-swimming-water
 - [x] person-to-door
-- [ ] person-to-portal
-- [ ] person-water-arms-raised
-- [ ] person-waving
+- [x] person-to-portal
+- [x] person-water-arms-raised
+- [x] person-waving
 - [x] peruvian-soles-sign
 - [x] phone-arrow-down-left
 - [x] phone-arrow-right
@@ -3291,19 +3291,19 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] pickleball
 - [x] pie
 - [x] pig
-- [ ] pinata
-- [ ] pinball
+- [x] pinata
+- [x] pinball
 - [x] pineapple
 - [x] pipe
 - [x] pipe-circle-check
 - [x] pipe-collar
 - [x] pipe-section
-- [ ] pipe-smoking
+- [x] pipe-smoking
 - [x] pipe-valve
 - [x] pizza
 - [x] plane-engines
 - [x] plane-flying
-- [ ] plane-landing-gear
+- [x] plane-landing-gear
 - [x] plane-prop
 - [x] plane-tail
 - [x] plane-up-slash
@@ -3316,10 +3316,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] podium
 - [x] podium-star
 - [x] poker-chip
-- [ ] police-box
+- [x] police-box
 - [x] polish-zloty-sign
 - [x] poll-people
-- [ ] pompebled
+- [x] pompebled
 - [x] pool-8-ball
 - [x] popcorn
 - [x] popsicle
@@ -3332,10 +3332,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] print-magnifying-glass
 - [x] print-slash
 - [x] projector
-- [ ] pump
-- [ ] pump-impeller
+- [x] pump
+- [x] pump-impeller
 - [x] pumpkin
-- [ ] puzzle
+- [x] puzzle
 - [x] puzzle-piece-simple
 
 ## Extended: Q (2/2)
@@ -3343,11 +3343,11 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] qrcode-read
 - [x] quotes
 
-## Extended: R (61/67)
+## Extended: R (67/67)
 
 - [x] rabbit
-- [ ] rabbit-running
-- [ ] raccoon
+- [x] rabbit-running
+- [x] raccoon
 - [x] racquet
 - [x] radar
 - [x] radio-tuner
@@ -3355,7 +3355,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] raindrops
 - [x] ram
 - [x] ramp-loading
-- [ ] raygun
+- [x] raygun
 - [x] rectangle
 - [x] rectangle-4k
 - [x] rectangle-api
@@ -3380,7 +3380,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] rectangle-wide
 - [x] rectangles-mixed
 - [x] reel
-- [ ] reflect-both
+- [x] reflect-both
 - [x] reflect-horizontal
 - [x] reflect-vertical
 - [x] refrigerator
@@ -3399,10 +3399,10 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] right-to-line (as `arrow-right-to-line`)
 - [x] ring-diamond
 - [x] rings-wedding
-- [ ] robot-astromech
+- [x] robot-astromech
 - [x] rocket-launch
 - [x] rocket-vertical (as `rocket`)
-- [ ] roller-coaster
+- [x] roller-coaster
 - [x] rotate-exclamation
 - [x] rotate-reverse
 - [x] route-highway
@@ -3413,7 +3413,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] ruler-triangle
 - [x] rv
 
-## Extended: S (294/317)
+## Extended: S (313/317)
 
 - [x] sack
 - [x] salad
@@ -3421,14 +3421,14 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] sandwich
 - [x] sausage
 - [x] saxophone
-- [ ] saxophone-fire
+- [x] saxophone-fire
 - [x] scalpel
-- [ ] scalpel-line-dashed
+- [x] scalpel-line-dashed
 - [x] scanner-gun
 - [x] scanner-image
 - [x] scanner-keyboard
 - [x] scanner-touchscreen
-- [ ] scarecrow
+- [x] scarecrow
 - [x] scarf
 - [x] school-unlock
 - [x] scooter
@@ -3436,7 +3436,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] screencast
 - [x] scribble
 - [x] scroll-old
-- [ ] scrubber
+- [x] scrubber
 - [x] scythe
 - [x] sd-cards
 - [x] seal
@@ -3445,7 +3445,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] seat
 - [x] seat-airline
 - [x] seat-airline-window
-- [ ] seats
+- [x] seats
 - [x] semicolon
 - [x] send-back
 - [x] send-backward
@@ -3468,14 +3468,14 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] shield-slash
 - [x] shield-user
 - [x] shield-xmark
-- [ ] ship-large
+- [x] ship-large
 - [x] shirt-jersey
 - [x] shirt-long-sleeve
 - [x] shirt-running
 - [x] shirt-tank-top
 - [x] shish-kebab
 - [x] shoe
-- [ ] shop-24
+- [x] shop-24
 - [x] shorts
 - [x] shovel
 - [x] shovel-snow
@@ -3509,7 +3509,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] sim-cards
 - [x] siren
 - [x] siren-on (as `siren`)
-- [ ] skeleton
+- [x] skeleton
 - [x] skeleton-ribs
 - [x] ski-boot
 - [x] ski-boot-ski
@@ -3526,11 +3526,11 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] sneaker
 - [x] sneaker-running (as `sneaker`)
 - [x] snooze
-- [ ] snow-blowing
+- [x] snow-blowing
 - [x] snowflake-droplets
 - [x] snowflakes
 - [x] snowman-head
-- [ ] snowmobile-blank
+- [x] snowmobile-blank
 - [x] soft-serve
 - [x] solar-system
 - [ ] space-station-moon
@@ -3546,9 +3546,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] spinner-scale (as `spinner`)
 - [x] spinner-third
 - [x] split
-- [ ] sportsball
+- [x] sportsball
 - [x] sprinkler
-- [ ] sprinkler-ceiling
+- [x] sprinkler-ceiling
 - [x] square-0
 - [x] square-1
 - [x] square-2
@@ -3608,7 +3608,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] square-exclamation
 - [x] square-f
 - [x] square-florin
-- [ ] square-fragile
+- [x] square-fragile
 - [x] square-franc
 - [x] square-g
 - [x] square-guarani
@@ -3686,7 +3686,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] square-z
 - [x] squareapore-dollar (as `square-singapore-dollar`)
 - [x] squid
-- [ ] squirrel
+- [x] squirrel
 - [x] stadium
 - [x] staff
 - [x] stair-car
@@ -3695,20 +3695,20 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] star-exclamation
 - [x] star-pointed
 - [x] star-pointed-half
-- [ ] star-pointed-half-outline
+- [x] star-pointed-half-outline
 - [x] star-shooting
-- [ ] starfighter
+- [x] starfighter
 - [ ] starfighter-twin-ion-engine
 - [ ] starfighter-twin-ion-engine-advanced
 - [x] stars
-- [ ] starship
-- [ ] starship-freighter
+- [x] starship
+- [x] starship-freighter
 - [x] steak
 - [x] steering-wheel
 - [x] stocking
 - [x] stomach
 - [x] stool
-- [ ] store-24
+- [x] store-24
 - [x] store-lock
 - [x] strawberry
 - [x] stretcher
@@ -3733,9 +3733,9 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] swords-laser
 - [x] symbols
 
-## Extended: T (152/166)
+## Extended: T (166/166)
 
-- [ ] t-rex
+- [x] t-rex
 - [x] table-bar
 - [x] table-cells-column-unlock
 - [x] table-cells-columns
@@ -3756,7 +3756,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] table-dining
 - [x] table-layout
 - [x] table-picnic
-- [ ] table-pivot
+- [x] table-pivot
 - [x] table-rows
 - [x] table-rows-add-above
 - [x] table-rows-add-below
@@ -3766,7 +3766,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] table-rows-remove-below
 - [x] table-slash
 - [x] table-tennis-paddle
-- [ ] table-tree
+- [x] table-tree
 - [x] tablet-rugged
 - [x] tablet-screen
 - [x] taco
@@ -3775,8 +3775,8 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] tally-2
 - [x] tally-3
 - [x] tally-4
-- [ ] tamale
-- [ ] tank-recovery
+- [x] tamale
+- [x] tank-recovery
 - [x] tank-water
 - [x] taxi-bus
 - [x] teddy-bear
@@ -3828,17 +3828,17 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] train-subway-tunnel
 - [x] train-track
 - [x] train-tunnel
-- [ ] transducer
+- [x] transducer
 - [x] transformer-bolt
 - [x] transmission
 - [x] transporter
-- [ ] transporter-1
-- [ ] transporter-2
-- [ ] transporter-3
-- [ ] transporter-4
-- [ ] transporter-5
-- [ ] transporter-6
-- [ ] transporter-7
+- [x] transporter-1
+- [x] transporter-2
+- [x] transporter-3
+- [x] transporter-4
+- [x] transporter-5
+- [x] transporter-6
+- [x] transporter-7
 - [x] transporter-empty
 - [x] trash-can-check
 - [x] trash-can-clock
@@ -3889,7 +3889,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] trumpet
 - [x] tty-answer
 - [x] tugrik-sign
-- [ ] turkey
+- [x] turkey
 - [x] turn-down-left (as `arrow-turn-down-left`)
 - [x] turn-down-right (as `arrow-turn-down-right`)
 - [x] turn-left (as `arrow-turn-left`)
@@ -3902,7 +3902,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] tv-retro
 - [x] typewriter
 
-## Extended: U (81/87)
+## Extended: U (86/87)
 
 - [x] u-turn-down-left (as `arrow-u-turn-down-left`)
 - [x] u-turn-down-right (as `arrow-u-turn-down-right`)
@@ -3915,7 +3915,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] ufo
 - [x] ufo-beam
 - [x] umbrella-simple
-- [ ] unicorn
+- [x] unicorn
 - [x] unicycle
 - [x] uniform-martial-arts
 - [x] union
@@ -3933,7 +3933,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] user-alien
 - [x] user-beard
 - [x] user-beard-bolt
-- [ ] user-bounty-hunter
+- [x] user-bounty-hunter
 - [x] user-chef
 - [x] user-chef-hair-long
 - [x] user-circle-minus
@@ -3952,7 +3952,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] user-hair-long
 - [x] user-hair-mullet
 - [x] user-hat-tie
-- [ ] user-hat-tie-magnifying-glass
+- [x] user-hat-tie-magnifying-glass
 - [x] user-headset
 - [x] user-helmet-safety
 - [x] user-hoodie
@@ -3973,8 +3973,8 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] user-police-tie-hair-long
 - [x] user-question
 - [x] user-robot
-- [ ] user-robot-xmarks
-- [ ] user-shakespeare
+- [x] user-robot-xmarks
+- [x] user-shakespeare
 - [ ] user-sith
 - [x] user-tie-hair
 - [x] user-tie-hair-long
@@ -4008,7 +4008,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] violin
 - [x] volume-slash
 
-## Extended: W (45/46)
+## Extended: W (46/46)
 
 - [x] waffle
 - [x] wagon-covered
@@ -4052,7 +4052,7 @@ Want to help? Pick unchecked icons, follow [CONTRIBUTING.md](CONTRIBUTING.md) an
 - [x] window-frame-open
 - [x] windsock
 - [x] wine-glass-crack
-- [ ] wireless
+- [x] wireless
 - [x] wreath
 - [x] wreath-laurel (as `wreath`)
 - [x] wrench-simple

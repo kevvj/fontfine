@@ -10,6 +10,18 @@
     ],
     "animation": "pulse"
   },
+  "360-degrees": {
+    "category": "Actions",
+    "tags": [
+      "360",
+      "degrees",
+      "rotate",
+      "panorama",
+      "view",
+      "grados"
+    ],
+    "animation": "spin"
+  },
   "abacus": {
     "category": "Objects",
     "tags": [
@@ -100,6 +112,17 @@
       "screen",
       "stream",
       "share"
+    ],
+    "animation": "pulse"
+  },
+  "airplay-audio": {
+    "category": "Music & Audio",
+    "tags": [
+      "airplay",
+      "audio",
+      "stream",
+      "speaker",
+      "cast"
     ],
     "animation": "pulse"
   },
@@ -228,6 +251,34 @@
       "disco"
     ],
     "animation": "spin-slow"
+  },
+  "album-collection-circle-plus": {
+    "category": "Music & Audio",
+    "tags": [
+      "album",
+      "collection",
+      "circle",
+      "plus",
+      "records",
+      "vinyl",
+      "music",
+      "add"
+    ],
+    "animation": "pop"
+  },
+  "album-collection-circle-user": {
+    "category": "Music & Audio",
+    "tags": [
+      "album",
+      "collection",
+      "circle",
+      "user",
+      "records",
+      "vinyl",
+      "music",
+      "person"
+    ],
+    "animation": "pop"
   },
   "alicorn": {
     "category": "Nature",
@@ -2277,6 +2328,20 @@
     ],
     "animation": "nudge-right"
   },
+  "arrows-turn-to-dots": {
+    "category": "Arrows",
+    "tags": [
+      "arrows",
+      "turn",
+      "to",
+      "dots",
+      "route",
+      "direction",
+      "branch",
+      "flecha"
+    ],
+    "animation": "nudge-right"
+  },
   "arrows-up-down": {
     "category": "Arrows",
     "tags": [
@@ -3744,6 +3809,18 @@
     ],
     "animation": "pop"
   },
+  "biohazard": {
+    "category": "Status",
+    "tags": [
+      "biohazard",
+      "danger",
+      "toxic",
+      "virus",
+      "warning",
+      "peligro"
+    ],
+    "animation": "spin"
+  },
   "bird": {
     "category": "Nature",
     "tags": [
@@ -3911,6 +3988,17 @@
     ],
     "animation": "slide"
   },
+  "blog": {
+    "category": "Communication",
+    "tags": [
+      "blog",
+      "write",
+      "post",
+      "article",
+      "feed"
+    ],
+    "animation": "pop"
+  },
   "blueberries": {
     "category": "Nature",
     "tags": [
@@ -4021,6 +4109,17 @@
       "roto"
     ],
     "animation": "shake"
+  },
+  "bong": {
+    "category": "Objects",
+    "tags": [
+      "bong",
+      "smoke",
+      "water",
+      "pipe",
+      "pipa"
+    ],
+    "animation": "float"
   },
   "book": {
     "category": "Objects",
@@ -5927,6 +6026,18 @@
     ],
     "animation": "swing"
   },
+  "broom-ball": {
+    "category": "Objects",
+    "tags": [
+      "broom",
+      "ball",
+      "magic",
+      "fly",
+      "sport",
+      "escoba"
+    ],
+    "animation": "float"
+  },
   "broom-wide": {
     "category": "Objects",
     "tags": [
@@ -6147,6 +6258,18 @@
     ],
     "animation": "pop"
   },
+  "building-ngo": {
+    "category": "Places",
+    "tags": [
+      "building",
+      "ngo",
+      "charity",
+      "organization",
+      "edificio",
+      "ong"
+    ],
+    "animation": "bounce"
+  },
   "building-shield": {
     "category": "Places",
     "tags": [
@@ -6158,6 +6281,18 @@
       "safe"
     ],
     "animation": "pop"
+  },
+  "building-un": {
+    "category": "Places",
+    "tags": [
+      "building",
+      "un",
+      "united",
+      "nations",
+      "edificio",
+      "onu"
+    ],
+    "animation": "bounce"
   },
   "building-user": {
     "category": "Places",
@@ -7211,6 +7346,18 @@
     ],
     "animation": "wiggle"
   },
+  "cannabis": {
+    "category": "Nature",
+    "tags": [
+      "cannabis",
+      "leaf",
+      "plant",
+      "weed",
+      "hoja",
+      "marihuana"
+    ],
+    "animation": "float"
+  },
   "cannon": {
     "category": "Objects",
     "tags": [
@@ -7313,6 +7460,18 @@
       "office",
       "company",
       "city"
+    ],
+    "animation": "bounce"
+  },
+  "car-bump": {
+    "category": "Objects",
+    "tags": [
+      "car",
+      "bump",
+      "speed",
+      "road",
+      "auto",
+      "tope"
     ],
     "animation": "bounce"
   },
@@ -10102,6 +10261,18 @@
       "initial"
     ],
     "animation": "pop"
+  },
+  "circle-gf": {
+    "category": "Interface",
+    "tags": [
+      "circle",
+      "gf",
+      "gluten",
+      "free",
+      "food",
+      "sin"
+    ],
+    "animation": "pulse"
   },
   "circle-guarani": {
     "category": "Objects",
@@ -13848,6 +14019,17 @@
     ],
     "animation": "nudge-right"
   },
+  "democrat": {
+    "category": "Nature",
+    "tags": [
+      "democrat",
+      "donkey",
+      "politics",
+      "party",
+      "burro"
+    ],
+    "animation": "bounce"
+  },
   "desk": {
     "category": "Objects",
     "tags": [
@@ -15750,6 +15932,19 @@
       "eye",
       "dropper",
       "full",
+      "color",
+      "picker",
+      "pipette",
+      "gotero"
+    ],
+    "animation": "wiggle"
+  },
+  "eye-dropper-half": {
+    "category": "Objects",
+    "tags": [
+      "eye",
+      "dropper",
+      "half",
       "color",
       "picker",
       "pipette",
@@ -19500,6 +19695,18 @@
     ],
     "animation": "spin"
   },
+  "football-helmet": {
+    "category": "Objects",
+    "tags": [
+      "football",
+      "helmet",
+      "american",
+      "sport",
+      "nfl",
+      "casco"
+    ],
+    "animation": "bounce"
+  },
   "fork": {
     "category": "Objects",
     "tags": [
@@ -19720,6 +19927,20 @@
       "handheld",
       "portable",
       "gaming"
+    ],
+    "animation": "wiggle"
+  },
+  "game-console-handheld-crank": {
+    "category": "Media",
+    "tags": [
+      "game",
+      "console",
+      "handheld",
+      "crank",
+      "gaming",
+      "portable",
+      "manivela",
+      "consola"
     ],
     "animation": "wiggle"
   },
@@ -21876,6 +22097,18 @@
     ],
     "animation": "rock"
   },
+  "hat-cowboy-side": {
+    "category": "Objects",
+    "tags": [
+      "hat",
+      "cowboy",
+      "side",
+      "western",
+      "sombrero",
+      "vaquero"
+    ],
+    "animation": "bounce"
+  },
   "hat-santa": {
     "category": "Religion",
     "tags": [
@@ -22507,6 +22740,19 @@
       "badge"
     ],
     "animation": "pop"
+  },
+  "hexagon-vertical-nft": {
+    "category": "Technology",
+    "tags": [
+      "hexagon",
+      "vertical",
+      "nft",
+      "crypto",
+      "token",
+      "blockchain",
+      "hexagono"
+    ],
+    "animation": "pulse"
   },
   "hexagon-xmark": {
     "category": "Interface",
@@ -24093,6 +24339,17 @@
     ],
     "animation": "nudge-up"
   },
+  "joint": {
+    "category": "Objects",
+    "tags": [
+      "joint",
+      "smoke",
+      "weed",
+      "cigarette",
+      "porro"
+    ],
+    "animation": "float"
+  },
   "joystick": {
     "category": "Technology",
     "tags": [
@@ -24318,6 +24575,17 @@
       "atril"
     ],
     "animation": "bounce"
+  },
+  "khanda": {
+    "category": "Religion",
+    "tags": [
+      "khanda",
+      "sikh",
+      "sikhism",
+      "symbol",
+      "religion"
+    ],
+    "animation": "pulse"
   },
   "kidneys": {
     "category": "Health",
@@ -29330,6 +29598,17 @@
     ],
     "animation": "swing"
   },
+  "om": {
+    "category": "Religion",
+    "tags": [
+      "om",
+      "hindu",
+      "yoga",
+      "aum",
+      "hinduismo"
+    ],
+    "animation": "pulse"
+  },
   "omega": {
     "category": "Letters & Numbers",
     "tags": [
@@ -32560,6 +32839,18 @@
     ],
     "animation": "bars"
   },
+  "pompebled": {
+    "category": "Nature",
+    "tags": [
+      "pompebled",
+      "water",
+      "lily",
+      "leaf",
+      "heart",
+      "friesland"
+    ],
+    "animation": "float"
+  },
   "poo": {
     "category": "Objects",
     "tags": [
@@ -33731,6 +34022,17 @@
       "message"
     ],
     "animation": "nudge-left"
+  },
+  "republican": {
+    "category": "Nature",
+    "tags": [
+      "republican",
+      "elephant",
+      "politics",
+      "party",
+      "elefante"
+    ],
+    "animation": "bounce"
   },
   "restroom": {
     "category": "Places",
@@ -36442,6 +36744,19 @@
     ],
     "animation": "wobble"
   },
+  "snowmobile-blank": {
+    "category": "Objects",
+    "tags": [
+      "snowmobile",
+      "blank",
+      "snow",
+      "vehicle",
+      "winter",
+      "moto",
+      "nieve"
+    ],
+    "animation": "nudge-right"
+  },
   "soap": {
     "category": "Objects",
     "tags": [
@@ -36582,6 +36897,19 @@
       "pica"
     ],
     "animation": "pop"
+  },
+  "spaghetti-monster-flying": {
+    "category": "Religion",
+    "tags": [
+      "spaghetti",
+      "monster",
+      "flying",
+      "pasta",
+      "parody",
+      "noodles",
+      "monstruo"
+    ],
+    "animation": "float"
   },
   "sparkle": {
     "category": "Interface",
@@ -36773,6 +37101,17 @@
     ],
     "animation": "rock"
   },
+  "sportsball": {
+    "category": "Objects",
+    "tags": [
+      "sportsball",
+      "ball",
+      "game",
+      "sport",
+      "balon"
+    ],
+    "animation": "bounce"
+  },
   "spray-can": {
     "category": "Objects",
     "tags": [
@@ -36806,6 +37145,18 @@
       "lawn"
     ],
     "animation": "pulse"
+  },
+  "sprinkler-ceiling": {
+    "category": "Objects",
+    "tags": [
+      "sprinkler",
+      "ceiling",
+      "fire",
+      "water",
+      "safety",
+      "rociador"
+    ],
+    "animation": "nudge-down"
   },
   "sprout": {
     "category": "Nature",
@@ -37585,6 +37936,18 @@
       "money"
     ],
     "animation": "pop"
+  },
+  "square-fragile": {
+    "category": "Objects",
+    "tags": [
+      "square",
+      "fragile",
+      "glass",
+      "shipping",
+      "delicate",
+      "fragil"
+    ],
+    "animation": "pulse"
   },
   "square-franc": {
     "category": "Objects",
@@ -38874,6 +39237,18 @@
     ],
     "animation": "spin"
   },
+  "star-pointed-half-outline": {
+    "category": "Interface",
+    "tags": [
+      "star",
+      "pointed",
+      "half",
+      "outline",
+      "rating",
+      "estrella"
+    ],
+    "animation": "pulse"
+  },
   "star-shooting": {
     "category": "Weather",
     "tags": [
@@ -38885,6 +39260,17 @@
     ],
     "animation": "nudge-diag"
   },
+  "starfighter": {
+    "category": "Technology",
+    "tags": [
+      "starfighter",
+      "space",
+      "ship",
+      "fighter",
+      "nave"
+    ],
+    "animation": "float"
+  },
   "stars": {
     "category": "Weather",
     "tags": [
@@ -38895,6 +39281,30 @@
       "shine"
     ],
     "animation": "glow"
+  },
+  "starship": {
+    "category": "Technology",
+    "tags": [
+      "starship",
+      "space",
+      "ship",
+      "nave",
+      "espacial"
+    ],
+    "animation": "float"
+  },
+  "starship-freighter": {
+    "category": "Technology",
+    "tags": [
+      "starship",
+      "freighter",
+      "space",
+      "ship",
+      "cargo",
+      "nave",
+      "carga"
+    ],
+    "animation": "float"
   },
   "steak": {
     "category": "Objects",
@@ -39841,6 +40251,18 @@
     ],
     "animation": "pop"
   },
+  "table-pivot": {
+    "category": "Interface",
+    "tags": [
+      "table",
+      "pivot",
+      "spreadsheet",
+      "rotate",
+      "data",
+      "tabla"
+    ],
+    "animation": "pop"
+  },
   "table-rows": {
     "category": "Interface",
     "tags": [
@@ -39972,6 +40394,18 @@
       "game"
     ],
     "animation": "bounce"
+  },
+  "table-tree": {
+    "category": "Interface",
+    "tags": [
+      "table",
+      "tree",
+      "hierarchy",
+      "data",
+      "rows",
+      "tabla"
+    ],
+    "animation": "pop"
   },
   "tablet": {
     "category": "Technology",
@@ -40129,6 +40563,29 @@
       "score"
     ],
     "animation": "pop"
+  },
+  "tamale": {
+    "category": "Objects",
+    "tags": [
+      "tamale",
+      "mexican",
+      "corn",
+      "food",
+      "tamal"
+    ],
+    "animation": "bounce"
+  },
+  "tank-recovery": {
+    "category": "Objects",
+    "tags": [
+      "tank",
+      "recovery",
+      "military",
+      "vehicle",
+      "tow",
+      "tanque"
+    ],
+    "animation": "nudge-right"
   },
   "tank-water": {
     "category": "Places",
@@ -41370,6 +41827,17 @@
     ],
     "animation": "drive"
   },
+  "transducer": {
+    "category": "Technology",
+    "tags": [
+      "transducer",
+      "sensor",
+      "ultrasound",
+      "signal",
+      "sonda"
+    ],
+    "animation": "pulse"
+  },
   "transformer-bolt": {
     "category": "Places",
     "tags": [
@@ -41413,6 +41881,83 @@
       "person"
     ],
     "animation": "flicker"
+  },
+  "transporter-1": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-2": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-3": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-4": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-5": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-6": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
+  },
+  "transporter-7": {
+    "category": "Technology",
+    "tags": [
+      "transporter",
+      "teleport",
+      "beam",
+      "person",
+      "teletransporte"
+    ],
+    "animation": "pulse"
   },
   "transporter-empty": {
     "category": "Technology",
@@ -42073,6 +42618,19 @@
     ],
     "animation": "nudge-right"
   },
+  "truck-field-un": {
+    "category": "Health",
+    "tags": [
+      "truck",
+      "field",
+      "un",
+      "united",
+      "nations",
+      "aid",
+      "camion"
+    ],
+    "animation": "nudge-right"
+  },
   "truck-fire": {
     "category": "Places",
     "tags": [
@@ -42143,6 +42701,18 @@
       "show"
     ],
     "animation": "drive"
+  },
+  "truck-moving": {
+    "category": "Objects",
+    "tags": [
+      "truck",
+      "moving",
+      "delivery",
+      "relocation",
+      "camion",
+      "mudanza"
+    ],
+    "animation": "nudge-right"
   },
   "truck-pickup": {
     "category": "Places",
@@ -45109,6 +45679,17 @@
       "copa"
     ],
     "animation": "rock"
+  },
+  "wireless": {
+    "category": "Technology",
+    "tags": [
+      "wireless",
+      "signal",
+      "radio",
+      "waves",
+      "inalambrico"
+    ],
+    "animation": "pulse"
   },
   "won-sign": {
     "category": "Letters & Numbers",
