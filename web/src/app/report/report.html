@@ -1,0 +1,66 @@
+<dialog #dialogo aria-labelledby="titulo-reporte" (close)="cerrar.emit()" (mousedown)="fondo($event)">
+  <form (submit)="enviar($event)">
+    <header>
+      <h2 id="titulo-reporte">{{ t().reportar }}</h2>
+      <button type="button" class="cerrar" [attr.aria-label]="t().cerrar" (click)="dialogo.close()">
+        <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+
+    @if (icono(); as i) {
+      <div class="elegido">
+        <span class="dibujo" [innerHTML]="i | svg: vista() : 56"></span>
+        <strong>{{ i.nombre }}</strong>
+        <button type="button" class="boton" (click)="icono.set(null)">{{ t().cambiarIcono }}</button>
+      </div>
+    } @else {
+      <label class="campo">
+        <span>{{ t().elegirIcono }}</span>
+        <input #buscar type="search" autocomplete="off" [placeholder]="t().buscarIcono" [value]="busqueda()"
+          (input)="busqueda.set(buscar.value)" (keydown.enter)="elegirPrimero($event)" />
+      </label>
+      @if (busqueda()) {
+        <div class="opciones">
+          @for (i of opciones(); track i.nombre) {
+            <button type="button" (click)="elegir(i)"><span [innerHTML]="i | svg: 'light' : 28"></span>{{ i.nombre }}</button>
+          } @empty {
+            <p class="nota">{{ t().sinResultados(busqueda()) }}</p>
+          }
+        </div>
+      }
+    }
+
+    <fieldset>
+      <legend>{{ t().version }}</legend>
+      <div class="partes">
+        <button type="button" [class.activa]="parte() === 'all'" [attr.aria-pressed]="parte() === 'all'" (click)="version.set('all')">{{ t().todasVersiones }}</button>
+        @for (v of versiones(); track v.id) {
+          <button type="button" [class.activa]="parte() === v.id" [attr.aria-pressed]="parte() === v.id" (click)="version.set(v.id)">
+            @if (icono(); as i) { <span [innerHTML]="i | svg: v.id : 26"></span> }
+            {{ v.nombre }}
+          </button>
+        }
+      </div>
+    </fieldset>
+
+    <label class="campo">
+      <span>{{ t().motivo }} <small>{{ t().opcional }}</small></span>
+      <select #sel (change)="motivo.set(sel.value)">
+        <option value="">{{ t().sinMotivo }}</option>
+        @for (m of motivos; track m) { <option [value]="m" [selected]="motivo() === m">{{ t().motivos[m] }}</option> }
+      </select>
+    </label>
+    <label class="campo">
+      <span>{{ t().masDetalles }} <small>{{ t().opcional }}</small></span>
+      <textarea #det rows="3" maxlength="1000" [value]="detalles()" (input)="detalles.set(det.value)"></textarea>
+    </label>
+    <input #web class="trampa" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" (input)="trampa = web.value" />
+    <p class="nota">{{ t().notaReporte }}</p>
+
+    @if (estado() === 'limite') { <p class="fallo" role="alert">{{ t().reporteLimite }}</p> }
+    @if (estado() === 'error') {
+      <p class="fallo" role="alert">{{ t().reporteFallo }} <a [href]="enlace()" target="_blank" rel="noopener">{{ t().abrirGithub }}</a></p>
+    }
+    <button type="submit" class="boton principal" [disabled]="!icono() || estado() === 'enviando'">{{ estado() === 'enviando' ? t().enviando : t().enviar }}</button>
+  </form>
+</dialog>

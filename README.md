@@ -118,6 +118,10 @@ npm start
 
 New icons are welcome, drawn by hand or with AI. Read [CONTRIBUTING.md](CONTRIBUTING.md) and pick missing icons from the [roadmap](ROADMAP.md). AI assistants: follow [AGENTS.md](AGENTS.md), or use the [prompt for chat AIs](docs/ai-prompt.md). Every pull request is checked automatically (`node scripts/check.mjs`) and reviewed before merging.
 
+## Report an icon
+
+Spotted a badly drawn icon? Press **Report** on the [website](https://fontfine.js.org), pick the icon and the variant and send it. No account needed; details are optional.
+
 ## License
 
 [MIT](LICENSE)

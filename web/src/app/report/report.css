@@ -1,0 +1,42 @@
+dialog {
+  width: 620px; max-width: calc(100vw - 32px); max-height: calc(100dvh - 32px); padding: 0; overflow: auto;
+  border: 1px solid var(--borde); border-radius: 17.5px; background: var(--tarjeta); color: var(--texto);
+}
+dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+form { display: flex; flex-direction: column; gap: 17.5px; padding: 25px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h2 { margin: 0; font-size: 22.5px; }
+.cerrar { display: inline-flex; border: 0; background: none; color: var(--texto-2); padding: 7.5px; border-radius: 10px; cursor: pointer; }
+.cerrar:hover { background: var(--suave-fondo); color: var(--texto); }
+.elegido { display: flex; align-items: center; gap: 15px; }
+.elegido strong { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.dibujo { display: inline-flex; padding: 10px; border-radius: 12.5px; background: var(--suave-fondo); color: var(--icono); }
+.campo { display: flex; flex-direction: column; gap: 7.5px; }
+.campo span, legend { font-size: 16.25px; font-weight: 600; }
+small { font-weight: 400; color: var(--texto-2); }
+input, select, textarea {
+  font: inherit; font-size: 17.5px; padding: 10px 12.5px; border: 1px solid var(--borde-fuerte); border-radius: 12.5px;
+  background: var(--fondo); color: var(--texto); width: 100%;
+}
+textarea { resize: vertical; }
+select:focus-visible, textarea:focus-visible { outline: 2.5px solid var(--texto); outline-offset: 2.5px; }
+.opciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 5px; max-height: 220px; overflow: auto; }
+.opciones button {
+  display: flex; align-items: center; gap: 10px; padding: 7.5px; border: 0; border-radius: 10px; background: none;
+  color: var(--texto); font: inherit; font-size: 15px; text-align: left; cursor: pointer; overflow-wrap: anywhere;
+}
+.opciones button:hover { background: var(--suave-fondo); }
+.opciones span, .partes span { display: inline-flex; color: var(--icono); flex: none; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: 7.5px; }
+.partes { display: flex; flex-wrap: wrap; gap: 7.5px; }
+.partes button {
+  display: flex; align-items: center; gap: 7.5px; padding: 7.5px 12.5px; border: 1px solid var(--borde-fuerte); border-radius: 12.5px;
+  background: none; color: var(--texto); font: inherit; font-size: 15px; cursor: pointer;
+}
+.partes .activa { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
+.nota { margin: 0; font-size: 15px; color: var(--texto-2); }
+.fallo { margin: 0; font-size: 16.25px; }
+.fallo a { color: inherit; }
+.boton:disabled { opacity: .5; cursor: not-allowed; }
+.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; padding: 0; border: 0; }

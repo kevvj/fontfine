@@ -5,6 +5,7 @@ import { SvgPipe } from './svg.pipe';
 import { cambiarIdioma, idioma, t } from './data/i18n';
 import { Detalle } from './detail/detail';
 import { Docs } from './docs/docs';
+import { Reporte } from './report/report';
 
 const TODAS = 'All';
 /** Íconos por página en la rejilla. */
@@ -12,7 +13,7 @@ const POR_PAGINA = 100;
 
 @Component({
   selector: 'app-root',
-  imports: [SvgPipe, Detalle, Docs],
+  imports: [SvgPipe, Detalle, Docs, Reporte],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
@@ -38,6 +39,8 @@ export class App {
     esRelleno(this.version()) ? this.version() : (VERSIONES.find((v) => v.grosor === this.grosor())?.id ?? null));
   protected readonly tema = signal<'claro' | 'oscuro'>('claro');
   protected readonly seleccionado = signal<Icono | null>(null);
+  /** Formulario de reporte abierto. */
+  protected readonly reportando = signal(false);
   protected readonly aviso = signal<string | null>(null);
   /** Página visible: buscador de íconos o documentación. */
   protected readonly pagina = signal<'icons' | 'docs'>('icons');
@@ -207,12 +210,13 @@ export class App {
   protected clicFuera(e: MouseEvent): void {
     if (!this.seleccionado()) return;
     const t = e.target as HTMLElement | null;
-    if (!t?.isConnected || t.closest('app-detalle, .tarjeta, .controles, .barra')) return;
+    if (!t?.isConnected || t.closest('app-detalle, app-reporte, .tarjeta, .controles, .barra')) return;
     this.seleccionado.set(null);
   }
 
   @HostListener('document:keydown', ['$event'])
   protected teclas(e: KeyboardEvent): void {
+    if (this.reportando()) return;
     const enCampo = (e.target as HTMLElement | null)?.closest('input, textarea');
     if (e.key === '/' && !enCampo) {
       e.preventDefault();

@@ -31,6 +31,7 @@ export class Detalle {
   readonly cambiarVersion = output<Version>();
   readonly etiqueta = output<string>();
   readonly avisar = output<string>();
+  readonly reportar = output<void>();
 
   /** Las marcas solo muestran Thin y Solid. */
   protected readonly versiones = computed(() => (soloThinSolid(this.icono()) ? VERSIONES.filter((v) => v.id === 'thin' || v.id === 'solid') : VERSIONES));
