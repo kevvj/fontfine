@@ -410,6 +410,17 @@
     ],
     "animation": "shake"
   },
+  "angel": {
+    "category": "People",
+    "tags": [
+      "angel",
+      "wings",
+      "halo",
+      "heaven",
+      "persona"
+    ],
+    "animation": "float"
+  },
   "angle": {
     "category": "Letters & Numbers",
     "tags": [
@@ -7165,6 +7176,19 @@
     ],
     "animation": "shake"
   },
+  "canoe-person": {
+    "category": "People",
+    "tags": [
+      "canoe",
+      "person",
+      "kayak",
+      "row",
+      "boat",
+      "canoa",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "capricorn": {
     "category": "Religion",
     "tags": [
@@ -9101,6 +9125,19 @@
     ],
     "animation": "bounce"
   },
+  "child-combatant": {
+    "category": "People",
+    "tags": [
+      "child",
+      "combatant",
+      "kid",
+      "soldier",
+      "war",
+      "nino",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "child-dress": {
     "category": "People",
     "tags": [
@@ -9109,6 +9146,19 @@
       "girl",
       "kid",
       "nina"
+    ],
+    "animation": "bounce"
+  },
+  "child-reaching": {
+    "category": "People",
+    "tags": [
+      "child",
+      "reaching",
+      "kid",
+      "arms",
+      "up",
+      "nino",
+      "persona"
     ],
     "animation": "bounce"
   },
@@ -22066,6 +22116,20 @@
     ],
     "animation": "pop"
   },
+  "helmet-un": {
+    "category": "People",
+    "tags": [
+      "helmet",
+      "un",
+      "peace",
+      "soldier",
+      "united",
+      "nations",
+      "casco",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "hexagon": {
     "category": "Interface",
     "tags": [
@@ -29981,6 +30045,32 @@
     ],
     "animation": "wave"
   },
+  "people-pulling": {
+    "category": "People",
+    "tags": [
+      "people",
+      "pulling",
+      "drag",
+      "help",
+      "rescue",
+      "jalar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "people-robbery": {
+    "category": "People",
+    "tags": [
+      "people",
+      "robbery",
+      "theft",
+      "crime",
+      "assault",
+      "robo",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "people-roof": {
     "category": "People",
     "tags": [
@@ -30150,6 +30240,19 @@
     ],
     "animation": "pop"
   },
+  "person-breastfeeding": {
+    "category": "People",
+    "tags": [
+      "person",
+      "breastfeeding",
+      "mother",
+      "baby",
+      "nursing",
+      "lactancia",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-burst": {
     "category": "People",
     "tags": [
@@ -30184,6 +30287,20 @@
       "moving",
       "delivery",
       "caja"
+    ],
+    "animation": "bounce"
+  },
+  "person-carry-empty": {
+    "category": "People",
+    "tags": [
+      "person",
+      "carry",
+      "empty",
+      "lift",
+      "arms",
+      "hold",
+      "cargar",
+      "persona"
     ],
     "animation": "bounce"
   },
@@ -30282,6 +30399,47 @@
     ],
     "animation": "rock"
   },
+  "person-dolly": {
+    "category": "People",
+    "tags": [
+      "person",
+      "dolly",
+      "cart",
+      "move",
+      "boxes",
+      "carretilla",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-dolly-empty": {
+    "category": "People",
+    "tags": [
+      "person",
+      "dolly",
+      "empty",
+      "cart",
+      "move",
+      "carretilla",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-dots-from-line": {
+    "category": "People",
+    "tags": [
+      "person",
+      "dots",
+      "from",
+      "line",
+      "epidemic",
+      "spread",
+      "contagion",
+      "contagio",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-dress": {
     "category": "People",
     "tags": [
@@ -30307,6 +30465,20 @@
     ],
     "animation": "pop"
   },
+  "person-dress-fairy": {
+    "category": "People",
+    "tags": [
+      "person",
+      "dress",
+      "fairy",
+      "magic",
+      "wings",
+      "woman",
+      "hada",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-dress-simple": {
     "category": "People",
     "tags": [
@@ -30318,6 +30490,31 @@
     ],
     "animation": "pop"
   },
+  "person-drowning": {
+    "category": "People",
+    "tags": [
+      "person",
+      "drowning",
+      "water",
+      "help",
+      "danger",
+      "ahogado",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-fairy": {
+    "category": "People",
+    "tags": [
+      "person",
+      "fairy",
+      "magic",
+      "wings",
+      "hada",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-falling": {
     "category": "People",
     "tags": [
@@ -30327,6 +30524,45 @@
       "man",
       "figure",
       "body",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-falling-burst": {
+    "category": "People",
+    "tags": [
+      "person",
+      "falling",
+      "burst",
+      "slip",
+      "accident",
+      "caida",
+      "golpe",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-from-portal": {
+    "category": "People",
+    "tags": [
+      "person",
+      "from",
+      "portal",
+      "exit",
+      "teleport",
+      "door",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-golfing": {
+    "category": "People",
+    "tags": [
+      "person",
+      "golfing",
+      "golf",
+      "sport",
+      "swing",
       "persona"
     ],
     "animation": "bounce"
@@ -30343,6 +30579,19 @@
     ],
     "animation": "wave"
   },
+  "person-harassing": {
+    "category": "People",
+    "tags": [
+      "person",
+      "harassing",
+      "abuse",
+      "shout",
+      "victim",
+      "acoso",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-hiking": {
     "category": "People",
     "tags": [
@@ -30354,6 +30603,112 @@
     ],
     "animation": "nudge-right"
   },
+  "person-limbs-wide": {
+    "category": "People",
+    "tags": [
+      "person",
+      "limbs",
+      "wide",
+      "star",
+      "jump",
+      "body",
+      "estirado",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-meditating": {
+    "category": "People",
+    "tags": [
+      "person",
+      "meditating",
+      "yoga",
+      "lotus",
+      "calm",
+      "meditar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-military-pointing": {
+    "category": "People",
+    "tags": [
+      "person",
+      "military",
+      "pointing",
+      "soldier",
+      "command",
+      "militar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-military-rifle": {
+    "category": "People",
+    "tags": [
+      "person",
+      "military",
+      "rifle",
+      "soldier",
+      "weapon",
+      "militar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-military-to-person": {
+    "category": "People",
+    "tags": [
+      "person",
+      "military",
+      "to",
+      "soldier",
+      "civilian",
+      "help",
+      "militar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-pinball": {
+    "category": "People",
+    "tags": [
+      "person",
+      "pinball",
+      "arcade",
+      "game",
+      "play",
+      "flipper",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-praying": {
+    "category": "People",
+    "tags": [
+      "person",
+      "praying",
+      "kneel",
+      "pray",
+      "worship",
+      "rezar",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-pregnant": {
+    "category": "People",
+    "tags": [
+      "person",
+      "pregnant",
+      "pregnancy",
+      "mother",
+      "baby",
+      "embarazada",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-rays": {
     "category": "People",
     "tags": [
@@ -30363,6 +30718,18 @@
       "man",
       "figure",
       "body",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-rifle": {
+    "category": "People",
+    "tags": [
+      "person",
+      "rifle",
+      "soldier",
+      "weapon",
+      "hunter",
       "persona"
     ],
     "animation": "bounce"
@@ -30391,6 +30758,46 @@
       "correr"
     ],
     "animation": "nudge-right"
+  },
+  "person-seat": {
+    "category": "People",
+    "tags": [
+      "person",
+      "seat",
+      "sit",
+      "chair",
+      "waiting",
+      "sentado",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-seat-reclined": {
+    "category": "People",
+    "tags": [
+      "person",
+      "seat",
+      "reclined",
+      "sit",
+      "recline",
+      "plane",
+      "sentado",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-seat-window": {
+    "category": "People",
+    "tags": [
+      "person",
+      "seat",
+      "window",
+      "plane",
+      "train",
+      "sentado",
+      "persona"
+    ],
+    "animation": "bounce"
   },
   "person-shelter": {
     "category": "People",
@@ -30432,6 +30839,47 @@
     ],
     "animation": "pop"
   },
+  "person-skating": {
+    "category": "People",
+    "tags": [
+      "person",
+      "skating",
+      "ice",
+      "skate",
+      "sport",
+      "patinaje",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-ski-jumping": {
+    "category": "People",
+    "tags": [
+      "person",
+      "ski",
+      "jumping",
+      "winter",
+      "sport",
+      "snow",
+      "salto",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-ski-lift": {
+    "category": "People",
+    "tags": [
+      "person",
+      "ski",
+      "lift",
+      "chairlift",
+      "snow",
+      "mountain",
+      "telesilla",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-skiing": {
     "category": "People",
     "tags": [
@@ -30443,6 +30891,46 @@
       "sport"
     ],
     "animation": "nudge-diag"
+  },
+  "person-sledding": {
+    "category": "People",
+    "tags": [
+      "person",
+      "sledding",
+      "snow",
+      "sled",
+      "winter",
+      "trineo",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-snowboarding": {
+    "category": "People",
+    "tags": [
+      "person",
+      "snowboarding",
+      "snow",
+      "sport",
+      "board",
+      "nieve",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-snowmobiling": {
+    "category": "People",
+    "tags": [
+      "person",
+      "snowmobiling",
+      "snow",
+      "vehicle",
+      "winter",
+      "moto",
+      "nieve",
+      "persona"
+    ],
+    "animation": "bounce"
   },
   "person-soccer": {
     "category": "People",
@@ -30526,6 +31014,19 @@
     ],
     "animation": "turn-y"
   },
+  "person-to-portal": {
+    "category": "People",
+    "tags": [
+      "person",
+      "to",
+      "portal",
+      "enter",
+      "teleport",
+      "door",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-walking": {
     "category": "People",
     "tags": [
@@ -30567,6 +31068,23 @@
     ],
     "animation": "nudge-right"
   },
+  "person-walking-dashed-line-arrow-right": {
+    "category": "People",
+    "tags": [
+      "person",
+      "walking",
+      "dashed",
+      "line",
+      "arrow",
+      "right",
+      "border",
+      "crossing",
+      "migrant",
+      "frontera",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "person-walking-luggage": {
     "category": "People",
     "tags": [
@@ -30589,6 +31107,34 @@
       "blind"
     ],
     "animation": "nudge-right"
+  },
+  "person-water-arms-raised": {
+    "category": "People",
+    "tags": [
+      "person",
+      "water",
+      "arms",
+      "raised",
+      "swim",
+      "beach",
+      "wave",
+      "agua",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
+  "person-waving": {
+    "category": "People",
+    "tags": [
+      "person",
+      "waving",
+      "hello",
+      "greet",
+      "hand",
+      "saludo",
+      "persona"
+    ],
+    "animation": "wiggle"
   },
   "peruvian-soles-sign": {
     "category": "Letters & Numbers",
@@ -41690,6 +42236,20 @@
     ],
     "animation": "pop"
   },
+  "user-bounty-hunter": {
+    "category": "People",
+    "tags": [
+      "user",
+      "bounty",
+      "hunter",
+      "helmet",
+      "visor",
+      "cazador",
+      "casco",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "user-check": {
     "category": "People",
     "tags": [
@@ -42111,6 +42671,21 @@
     ],
     "animation": "pop"
   },
+  "user-hat-tie-magnifying-glass": {
+    "category": "People",
+    "tags": [
+      "user",
+      "hat",
+      "tie",
+      "magnifying",
+      "glass",
+      "detective",
+      "search",
+      "spy",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "user-headset": {
     "category": "People",
     "tags": [
@@ -42467,6 +43042,19 @@
     ],
     "animation": "wobble"
   },
+  "user-robot-xmarks": {
+    "category": "People",
+    "tags": [
+      "user",
+      "robot",
+      "xmarks",
+      "dead",
+      "bot",
+      "error",
+      "persona"
+    ],
+    "animation": "bounce"
+  },
   "user-secret": {
     "category": "People",
     "tags": [
@@ -42479,6 +43067,20 @@
       "espía"
     ],
     "animation": "pop"
+  },
+  "user-shakespeare": {
+    "category": "People",
+    "tags": [
+      "user",
+      "shakespeare",
+      "writer",
+      "poet",
+      "ruff",
+      "theater",
+      "poeta",
+      "persona"
+    ],
+    "animation": "bounce"
   },
   "user-shield": {
     "category": "Security",
