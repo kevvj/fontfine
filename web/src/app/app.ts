@@ -1,12 +1,12 @@
 import { Component, HostListener, computed, effect, linkedSignal, signal, viewChild, ElementRef } from '@angular/core';
 import { ICONOS } from './data/icons.generated';
-import { GROSOR_MAX, GROSOR_MIN, Icono, Movimiento, Orden, VERSIONES, Version, esRelleno, normalizar } from './data/types';
+import { GROSOR_MAX, GROSOR_MIN, Icono, Movimiento, Orden, VERSIONES, Version, esRelleno, normalizar, versionDe } from './data/types';
 import { SvgPipe } from './svg.pipe';
 import { cambiarIdioma, idioma, t } from './data/i18n';
 import { Detalle } from './detail/detail';
 import { Docs } from './docs/docs';
 import { Reporte } from './report/report';
-import { modoReporte, reportes } from './report/reports';
+import { clave, marcarVistos, modoReporte, reportes, vistos } from './report/reports';
 
 const TODAS = 'All';
 /** Íconos por página en la rejilla. */
@@ -43,6 +43,14 @@ export class App {
   /** Reportar es personal: solo aparece en el navegador donde se activó. */
   protected readonly modoReporte = modoReporte;
   protected readonly reportes = reportes;
+  /** Versión que se está revisando (null con un grosor personalizado). */
+  protected readonly versionRevision = computed<Version | null>(() => this.versionActiva());
+  private readonly claveDe = (i: Icono): string => clave(i.nombre, versionDe(i, this.versionRevision() ?? 'light'));
+  protected visto(i: Icono): boolean { return vistos().has(this.claveDe(i)); }
+  protected alternarVisto(i: Icono): void {
+    if (!marcarVistos([this.claveDe(i)], !this.visto(i))) this.mostrarAviso(t().reporteFallo);
+  }
+  protected readonly cantidadVistos = computed(() => this.resultados().filter((i) => this.visto(i)).length);
   /** Formulario de reporte abierto. */
   protected readonly reportando = signal(false);
   protected readonly aviso = signal<string | null>(null);
@@ -214,7 +222,7 @@ export class App {
   protected clicFuera(e: MouseEvent): void {
     if (!this.seleccionado()) return;
     const t = e.target as HTMLElement | null;
-    if (!t?.isConnected || t.closest('app-detalle, app-reporte, .tarjeta, .controles, .barra')) return;
+    if (!t?.isConnected || t.closest('app-detalle, app-reporte, .tarjeta, .chulo, .controles, .barra')) return;
     this.seleccionado.set(null);
   }
 

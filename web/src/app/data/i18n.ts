@@ -52,6 +52,7 @@ const en = {
   reportar: 'Report icon', reportarCorto: 'Report', elegirIcono: 'Icon', buscarIcono: 'Search an icon…', cambiarIcono: 'Change', todasVersiones: 'All',
   motivo: 'What is wrong?', opcional: '(optional)', sinMotivo: 'Rather not say', masDetalles: 'More details',
   motivos: { overflow: 'Lines stick out or overlap', unclear: 'It does not look like its name', variant: 'This variant looks worse or different', other: 'Something else' } as Record<string, string>,
+  seVeBien: 'Looks good', todasBien: 'All good',
   guardarReporte: 'Save', reporteGuardado: 'Saved', reporteFallo: 'Could not save in this browser', misReportes: (n: number) => `My list (${n})`,
   quitar: 'Remove', copiarTodo: 'Copy all', vaciar: 'Clear list', reportesCopiados: 'List copied',
   // Docs
@@ -122,6 +123,7 @@ const es: Textos = {
   reportar: 'Reportar ícono', reportarCorto: 'Reportar', elegirIcono: 'Ícono', buscarIcono: 'Busca un ícono…', cambiarIcono: 'Cambiar', todasVersiones: 'Todas',
   motivo: '¿Qué está mal?', opcional: '(opcional)', sinMotivo: 'Prefiero no decir', masDetalles: 'Más detalles',
   motivos: { overflow: 'Hay líneas salidas o encimadas', unclear: 'No se parece a su nombre', variant: 'Esta versión se ve peor o distinta', other: 'Otra cosa' },
+  seVeBien: 'Se ve bien', todasBien: 'Todas bien',
   guardarReporte: 'Guardar', reporteGuardado: 'Guardado', reporteFallo: 'No se pudo guardar en este navegador', misReportes: (n) => `Mi lista (${n})`,
   quitar: 'Quitar', copiarTodo: 'Copiar todo', vaciar: 'Vaciar lista', reportesCopiados: 'Lista copiada',
   // Docs

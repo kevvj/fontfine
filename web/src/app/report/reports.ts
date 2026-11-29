@@ -30,3 +30,24 @@ export function guardarReportes(cambiar: (l: ReporteIcono[]) => ReporteIcono[]):
 
 export const textoReportes = (): string =>
   reportes().map((r) => ['- ' + r.icono + ' (' + r.version + ')', r.motivo, r.detalles.replace(/\s+/g, ' ').trim()].filter(Boolean).join(': ')).join('\n');
+
+/** Versiones que ya se vieron bien, como "icono:version". */
+const CLAVE_VISTOS = 'vistos';
+const cargarVistos = (): string[] => { try { const l = JSON.parse(leer(CLAVE_VISTOS) ?? '[]'); return Array.isArray(l) ? l : []; } catch { return []; } };
+export const vistos = signal<ReadonlySet<string>>(new Set(cargarVistos()));
+export const clave = (icono: string, version: string): string => icono + ':' + version;
+
+/** Pone o quita el chulito. Devuelve false si el navegador no pudo guardar. */
+export function marcarVistos(claves: string[], bien: boolean): boolean {
+  const s = new Set(cargarVistos());
+  for (const c of claves) { if (bien) s.add(c); else s.delete(c); }
+  try { localStorage.setItem(CLAVE_VISTOS, JSON.stringify([...s])); } catch { return false; }
+  vistos.set(s);
+  return true;
+}
+
+// Otra pestaña abierta de la web cambió la lista o los chulitos.
+addEventListener('storage', (e) => {
+  if (e.key === CLAVE) reportes.set(cargar());
+  if (e.key === CLAVE_VISTOS) vistos.set(new Set(cargarVistos()));
+});

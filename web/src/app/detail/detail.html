@@ -20,10 +20,17 @@
       <button type="button" [class.activa]="activa() === v.id" (click)="cambiarVersion.emit(v.id)"
         [attr.aria-pressed]="activa() === v.id">
         <span [innerHTML]="icono() | svg: v.id : 35"></span>
-        <small>{{ v.nombre }}</small>
+        <small>{{ v.nombre }}@if (modoReporte() && visto(v.id)) { ✓ }</small>
       </button>
     }
   </div>
+
+  @if (modoReporte()) {
+    <div class="acciones">
+      @if (activa(); as a) { <button type="button" class="boton" [class.principal]="visto(a)" [attr.aria-pressed]="visto(a)" (click)="marcar([a], !visto(a))">✓ {{ t().seVeBien }}</button> }
+      <button type="button" class="boton" [class.principal]="todosVistos()" [attr.aria-pressed]="todosVistos()" (click)="marcarTodas()">✓ {{ t().todasBien }}</button>
+    </div>
+  }
 
   <h3>{{ t().tamanos }}</h3>
   <div class="tamanos">

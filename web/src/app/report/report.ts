@@ -3,7 +3,7 @@ import { ICONOS } from '../data/icons.generated';
 import { Icono, VERSIONES, Version, normalizar, soloThinSolid } from '../data/types';
 import { t } from '../data/i18n';
 import { SvgPipe } from '../svg.pipe';
-import { guardarReportes, reportes, textoReportes } from './reports';
+import { clave, guardarReportes, marcarVistos, reportes, textoReportes } from './reports';
 
 type Parte = Version | 'all';
 
@@ -74,6 +74,9 @@ export class Reporte {
     const i = this.icono();
     if (!i) return;
     const ok = guardarReportes((l) => [...l, { icono: i.nombre, version: this.parte(), motivo: this.motivo(), detalles: this.detalles() }]);
+    // Si algo está mal, deja de estar visto bien.
+    const p = this.parte();
+    if (ok) marcarVistos((p === 'all' ? this.versiones().map((v) => v.id) : [p]).map((v) => clave(i.nombre, v)), false);
     this.avisar.emit(ok ? t().reporteGuardado : t().reporteFallo);
     if (ok) this.dialogo().nativeElement.close();
   }
