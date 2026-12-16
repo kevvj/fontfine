@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "fontfine.vercel.app" }],
+      "destination": "https://fontfine.js.org/:path*",
+      "permanent": true
+    }
+  ]
+}

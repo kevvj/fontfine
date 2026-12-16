@@ -2,7 +2,7 @@
 
 Free and open source **thin line icons**. Every icon comes in 6 variants (**thin**, **light**, **regular**, **bold**, **solid**, **duotone**) and the stroke width can be set to any value.
 
-**Browse the icons:** https://fontfine.vercel.app
+**Browse the icons:** https://fontfine.js.org
 
 ```bash
 npm install fontfine

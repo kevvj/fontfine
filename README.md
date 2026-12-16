@@ -2,7 +2,7 @@
 
 Free and open source icons with a thin, clean line style. Every icon comes in six versions (**Thin**, **Light**, **Regular**, **Bold**, **Solid** and **Duotone**), has its own animation, and the stroke width can be set to any value.
 
-**Website:** https://fontfine.vercel.app (search, preview and copy the SVG)
+**Website:** https://fontfine.js.org (search, preview and copy the SVG)
 
 > Íconos gratis y de código abierto, de línea fina. Cada ícono tiene 5 versiones y el grosor se puede ajustar.
 
