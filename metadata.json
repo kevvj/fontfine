@@ -20,7 +20,7 @@
       "view",
       "grados"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "abacus": {
     "category": "Objects",
@@ -31,7 +31,7 @@
       "school",
       "ábaco"
     ],
-    "animation": "slide"
+    "animation": "pop"
   },
   "accent-grave": {
     "category": "Letters & Numbers",
@@ -223,7 +223,7 @@
       "cover",
       "disco"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "album-circle-user": {
     "category": "Music & Audio",
@@ -237,7 +237,7 @@
       "cover",
       "disco"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "album-collection": {
     "category": "Music & Audio",
@@ -250,7 +250,7 @@
       "cover",
       "disco"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "album-collection-circle-plus": {
     "category": "Music & Audio",
@@ -1027,7 +1027,7 @@
       "exchange",
       "transfer"
     ],
-    "animation": "slide"
+    "animation": "pulse"
   },
   "arrow-left-from-arc": {
     "category": "Arrows",
@@ -1116,7 +1116,7 @@
       "horizontal",
       "swap"
     ],
-    "animation": "nudge-right"
+    "animation": "pulse"
   },
   "arrow-left-to-arc": {
     "category": "Arrows",
@@ -1387,7 +1387,7 @@
       "skip",
       "replay"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-rotate-left-15": {
     "category": "Media",
@@ -1402,7 +1402,7 @@
       "skip",
       "replay"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-rotate-left-30": {
     "category": "Media",
@@ -1417,7 +1417,7 @@
       "skip",
       "replay"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-rotate-right": {
     "category": "Arrows",
@@ -1441,7 +1441,7 @@
       "forward",
       "skip"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-rotate-right-15": {
     "category": "Media",
@@ -1454,7 +1454,7 @@
       "forward",
       "skip"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-rotate-right-30": {
     "category": "Media",
@@ -1467,7 +1467,7 @@
       "forward",
       "skip"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrow-trend-down": {
     "category": "Arrows",
@@ -1587,7 +1587,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-left"
+    "animation": "nudge-up"
   },
   "arrow-u-turn-down-right": {
     "category": "Arrows",
@@ -1600,7 +1600,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-right"
+    "animation": "nudge-up"
   },
   "arrow-u-turn-left-down": {
     "category": "Arrows",
@@ -1613,7 +1613,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-down"
+    "animation": "nudge-right"
   },
   "arrow-u-turn-left-up": {
     "category": "Arrows",
@@ -1626,7 +1626,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-up"
+    "animation": "nudge-right"
   },
   "arrow-u-turn-right-down": {
     "category": "Arrows",
@@ -1639,7 +1639,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-down"
+    "animation": "nudge-left"
   },
   "arrow-u-turn-right-up": {
     "category": "Arrows",
@@ -1652,7 +1652,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-up"
+    "animation": "nudge-left"
   },
   "arrow-u-turn-up-left": {
     "category": "Arrows",
@@ -1665,7 +1665,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-left"
+    "animation": "nudge-down"
   },
   "arrow-u-turn-up-right": {
     "category": "Arrows",
@@ -1678,7 +1678,7 @@
       "back",
       "return"
     ],
-    "animation": "nudge-right"
+    "animation": "nudge-down"
   },
   "arrow-up": {
     "category": "Arrows",
@@ -2184,7 +2184,7 @@
       "again",
       "cycle"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "arrows-repeat-1": {
     "category": "Arrows",
@@ -2196,7 +2196,7 @@
       "once",
       "song"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "arrows-retweet": {
     "category": "Arrows",
@@ -2352,7 +2352,7 @@
       "resize",
       "sort"
     ],
-    "animation": "nudge-up"
+    "animation": "pulse"
   },
   "arrows-up-down-left-right": {
     "category": "Arrows",
@@ -2398,7 +2398,7 @@
       "arroba",
       "symbol"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "atom": {
     "category": "Health",
@@ -2666,7 +2666,7 @@
       "award",
       "dollar"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "badge-percent": {
     "category": "Status",
@@ -2678,7 +2678,7 @@
       "award",
       "percent"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "badge-sheriff": {
     "category": "Security",
@@ -2770,7 +2770,7 @@
       "food",
       "rosca"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "bags-shopping": {
     "category": "Objects",
@@ -3633,7 +3633,7 @@
       "banca",
       "parque"
     ],
-    "animation": "float"
+    "animation": "pop"
   },
   "bezier-curve": {
     "category": "Interface",
@@ -3893,7 +3893,7 @@
       "telephone",
       "telefono"
     ],
-    "animation": "ring"
+    "animation": "shake"
   },
   "blinds": {
     "category": "Objects",
@@ -4516,7 +4516,7 @@
       "stage",
       "cabina"
     ],
-    "animation": "wave"
+    "animation": "pulse"
   },
   "border-all": {
     "category": "Interface",
@@ -5109,7 +5109,7 @@
       "adhesive",
       "roll"
     ],
-    "animation": "spin"
+    "animation": "bounce"
   },
   "boxes-stacked": {
     "category": "Objects",
@@ -5154,7 +5154,7 @@
       "syntax",
       "parenthesis"
     ],
-    "animation": "squash"
+    "animation": "pop"
   },
   "bracket-curly-right": {
     "category": "Interface",
@@ -5177,7 +5177,7 @@
       "syntax",
       "parenthesis"
     ],
-    "animation": "squash"
+    "animation": "pop"
   },
   "bracket-round-right": {
     "category": "Interface",
@@ -5189,7 +5189,7 @@
       "syntax",
       "parenthesis"
     ],
-    "animation": "squash"
+    "animation": "pop"
   },
   "bracket-square": {
     "category": "Interface",
@@ -5200,7 +5200,7 @@
       "syntax",
       "parenthesis"
     ],
-    "animation": "squash"
+    "animation": "pop"
   },
   "bracket-square-right": {
     "category": "Interface",
@@ -5212,7 +5212,7 @@
       "syntax",
       "parenthesis"
     ],
-    "animation": "squash"
+    "animation": "pop"
   },
   "brackets-curly": {
     "category": "Interface",
@@ -5884,7 +5884,7 @@
       "river",
       "puente"
     ],
-    "animation": "wave"
+    "animation": "pulse"
   },
   "bridge-water": {
     "category": "Places",
@@ -5930,7 +5930,7 @@
       "bag",
       "maletin"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "briefcase-medical": {
     "category": "Health",
@@ -5953,7 +5953,7 @@
       "clothing",
       "clothes"
     ],
-    "animation": "swing"
+    "animation": "float"
   },
   "brightness": {
     "category": "Interface",
@@ -6180,7 +6180,7 @@
       "alert",
       "status"
     ],
-    "animation": "shake"
+    "animation": "pop"
   },
   "building-circle-xmark": {
     "category": "Places",
@@ -6192,7 +6192,7 @@
       "rejected",
       "status"
     ],
-    "animation": "shake"
+    "animation": "pop"
   },
   "building-columns": {
     "category": "Places",
@@ -6229,7 +6229,7 @@
       "office",
       "locked"
     ],
-    "animation": "shake"
+    "animation": "pop"
   },
   "building-magnifying-glass": {
     "category": "Places",
@@ -6318,7 +6318,7 @@
       "farm",
       "bread"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "buildings": {
     "category": "Places",
@@ -6404,7 +6404,7 @@
       "help",
       "salvavidas"
     ],
-    "animation": "rock"
+    "animation": "float"
   },
   "buoy-mooring": {
     "category": "Objects",
@@ -6635,7 +6635,7 @@
       "spring",
       "mariposa"
     ],
-    "animation": "flicker"
+    "animation": "float"
   },
   "cabin": {
     "category": "Places",
@@ -6680,8 +6680,7 @@
       "plant",
       "succulent"
     ],
-    "animation": "rock",
-    "origin": "50% 100%"
+    "animation": "wobble"
   },
   "caduceus": {
     "category": "Health",
@@ -7081,7 +7080,7 @@
       "video",
       "vigilancia"
     ],
-    "animation": "turn-y"
+    "animation": "rock"
   },
   "camera-circle-ellipsis": {
     "category": "Media",
@@ -7118,7 +7117,7 @@
       "video",
       "pelicula"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "camera-polaroid": {
     "category": "Media",
@@ -7151,7 +7150,7 @@
       "selfie",
       "flip"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "camera-security": {
     "category": "Technology",
@@ -8218,7 +8217,7 @@
       "retro",
       "casete"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "cassette-vhs": {
     "category": "Media",
@@ -8230,7 +8229,7 @@
       "retro",
       "movie"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "castle": {
     "category": "Places",
@@ -8266,7 +8265,7 @@
       "ringed",
       "saturn"
     ],
-    "animation": "spin-slow"
+    "animation": "float"
   },
   "cauldron": {
     "category": "Objects",
@@ -8340,7 +8339,7 @@
       "work",
       "silla"
     ],
-    "animation": "spin-slow"
+    "animation": "turn-y"
   },
   "chalice": {
     "category": "Religion",
@@ -8652,7 +8651,7 @@
       "statistics",
       "torta"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "chart-pie-simple": {
     "category": "Interface",
@@ -8664,7 +8663,7 @@
       "statistics",
       "data"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "chart-pie-simple-circle-currency": {
     "category": "Interface",
@@ -8678,7 +8677,7 @@
       "statistics",
       "data"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "chart-pie-simple-circle-dollar": {
     "category": "Interface",
@@ -8692,7 +8691,7 @@
       "statistics",
       "data"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "chart-pyramid": {
     "category": "Interface",
@@ -10332,7 +10331,7 @@
       "dark",
       "light"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "circle-half-stroke-horizontal": {
     "category": "Interface",
@@ -10839,7 +10838,7 @@
       "25",
       "percent"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "circle-quarter-stroke": {
     "category": "Interface",
@@ -10862,7 +10861,7 @@
       "pie",
       "sections"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "circle-question": {
     "category": "Status",
@@ -11298,7 +11297,7 @@
       "error",
       "remove"
     ],
-    "animation": "quarter"
+    "animation": "pop"
   },
   "circle-y": {
     "category": "Letters & Numbers",
@@ -11401,7 +11400,7 @@
       "cinema",
       "claqueta"
     ],
-    "animation": "flip"
+    "animation": "pop"
   },
   "clapperboard-play": {
     "category": "Media",
@@ -11413,7 +11412,7 @@
       "video",
       "claqueta"
     ],
-    "animation": "flip"
+    "animation": "pulse"
   },
   "clarinet": {
     "category": "Music & Audio",
@@ -11461,8 +11460,7 @@
       "list",
       "portapapeles"
     ],
-    "animation": "rock",
-    "origin": "50% 0%"
+    "animation": "pop"
   },
   "clipboard-clock": {
     "category": "Files",
@@ -11474,8 +11472,7 @@
       "list",
       "portapapeles"
     ],
-    "animation": "rock",
-    "origin": "50% 0%"
+    "animation": "pop"
   },
   "clipboard-exclamation": {
     "category": "Files",
@@ -11487,8 +11484,7 @@
       "list",
       "portapapeles"
     ],
-    "animation": "rock",
-    "origin": "50% 0%"
+    "animation": "pop"
   },
   "clipboard-list": {
     "category": "Files",
@@ -11545,8 +11541,7 @@
       "list",
       "portapapeles"
     ],
-    "animation": "rock",
-    "origin": "50% 0%"
+    "animation": "pop"
   },
   "clipboard-user": {
     "category": "Files",
@@ -11754,7 +11749,7 @@
       "undo",
       "time"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "clock-seven": {
     "category": "Objects",
@@ -12442,7 +12437,7 @@
       "day",
       "bright"
     ],
-    "animation": "spin-slow"
+    "animation": "float"
   },
   "clover": {
     "category": "Nature",
@@ -12455,7 +12450,7 @@
       "four leaf",
       "trebol"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "club": {
     "category": "Objects",
@@ -12672,7 +12667,7 @@
       "cash",
       "moneda"
     ],
-    "animation": "flip"
+    "animation": "bounce"
   },
   "coin-blank": {
     "category": "Objects",
@@ -12705,7 +12700,7 @@
       "spin",
       "moneda"
     ],
-    "animation": "turn-y"
+    "animation": "flip"
   },
   "coins": {
     "category": "Objects",
@@ -13037,7 +13032,7 @@
       "message",
       "reply"
     ],
-    "animation": "write"
+    "animation": "pop"
   },
   "comment-plus": {
     "category": "Communication",
@@ -13294,7 +13289,7 @@
       "vintage",
       "mac"
     ],
-    "animation": "bounce"
+    "animation": "pop"
   },
   "computer-mouse": {
     "category": "Technology",
@@ -15031,7 +15026,7 @@
       "top",
       "toy"
     ],
-    "animation": "spin"
+    "animation": "wobble"
   },
   "dress": {
     "category": "Objects",
@@ -15193,7 +15188,7 @@
       "clothes",
       "secadora"
     ],
-    "animation": "spin"
+    "animation": "shake"
   },
   "dryer-heat": {
     "category": "Objects",
@@ -15205,7 +15200,7 @@
       "clothes",
       "secadora"
     ],
-    "animation": "spin"
+    "animation": "shake"
   },
   "duck": {
     "category": "Nature",
@@ -15407,7 +15402,7 @@
       "world",
       "pacific"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "eclipse": {
     "category": "Weather",
@@ -15682,7 +15677,7 @@
       "letter",
       "sobre"
     ],
-    "animation": "flip"
+    "animation": "pop"
   },
   "envelope-open-text": {
     "category": "Communication",
@@ -15768,7 +15763,7 @@
       "rubber",
       "borrador"
     ],
-    "animation": "wiggle"
+    "animation": "shake"
   },
   "escalator": {
     "category": "Places",
@@ -16213,7 +16208,7 @@
       "disappointed",
       "cansado"
     ],
-    "animation": "float"
+    "animation": "pop"
   },
   "face-drooling": {
     "category": "People",
@@ -16454,7 +16449,7 @@
       "emoji",
       "emotion"
     ],
-    "animation": "star"
+    "animation": "pop"
   },
   "face-grin-tears": {
     "category": "People",
@@ -17036,7 +17031,7 @@
       "agree",
       "emoji"
     ],
-    "animation": "shake"
+    "animation": "bounce"
   },
   "face-shush": {
     "category": "People",
@@ -17554,7 +17549,7 @@
       "air",
       "ventilador"
     ],
-    "animation": "spin"
+    "animation": "shake"
   },
   "farm": {
     "category": "Places",
@@ -17645,7 +17640,7 @@
       "park",
       "rueda"
     ],
-    "animation": "spin-slow"
+    "animation": "rock"
   },
   "ferry": {
     "category": "Places",
@@ -18823,7 +18818,7 @@
       "reset",
       "funnel"
     ],
-    "animation": "shake"
+    "animation": "pop"
   },
   "filter-list": {
     "category": "Interface",
@@ -19131,7 +19126,7 @@
       "light",
       "linterna"
     ],
-    "animation": "flicker"
+    "animation": "glow"
   },
   "flask": {
     "category": "Health",
@@ -19482,7 +19477,7 @@
       "configuration",
       "directory"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "folder-grid": {
     "category": "Files",
@@ -20081,7 +20076,7 @@
       "door",
       "portón"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "gauge": {
     "category": "Interface",
@@ -20199,7 +20194,7 @@
       "speedometer",
       "meter"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "gauge-simple-high": {
     "category": "Interface",
@@ -20212,7 +20207,7 @@
       "speedometer",
       "meter"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "gauge-simple-low": {
     "category": "Interface",
@@ -20225,7 +20220,7 @@
       "speedometer",
       "meter"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "gauge-simple-max": {
     "category": "Interface",
@@ -20238,7 +20233,7 @@
       "speedometer",
       "meter"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "gauge-simple-min": {
     "category": "Interface",
@@ -20251,7 +20246,7 @@
       "speedometer",
       "meter"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "gavel": {
     "category": "Objects",
@@ -20291,7 +20286,7 @@
       "code",
       "engranaje"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "gear-code": {
     "category": "Interface",
@@ -20308,7 +20303,7 @@
       "opciones",
       "preferencias"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "gear-complex": {
     "category": "Interface",
@@ -20333,7 +20328,7 @@
       "code",
       "engranaje"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "gear-complex-code": {
     "category": "Interface",
@@ -20346,7 +20341,7 @@
       "options",
       "engranaje"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "gears": {
     "category": "Interface",
@@ -20359,7 +20354,7 @@
       "engine",
       "engranajes"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "gem": {
     "category": "Objects",
@@ -20624,7 +20619,7 @@
       "geography",
       "school"
     ],
-    "animation": "spin-slow"
+    "animation": "rock"
   },
   "globe-wifi": {
     "category": "Technology",
@@ -20649,7 +20644,7 @@
       "site",
       "mundo"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "goal-net": {
     "category": "Objects",
@@ -21086,7 +21081,7 @@
       "refresh",
       "sync"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "guarani-sign": {
     "category": "Letters & Numbers",
@@ -21600,7 +21595,7 @@
       "favorite",
       "reward"
     ],
-    "animation": "star"
+    "animation": "pop"
   },
   "hand-horns": {
     "category": "People",
@@ -22107,7 +22102,7 @@
       "sombrero",
       "vaquero"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "hat-santa": {
     "category": "Religion",
@@ -22625,7 +22620,7 @@
       "six",
       "hexagono"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "hexagon-check": {
     "category": "Interface",
@@ -22726,7 +22721,7 @@
       "structure",
       "connections"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "hexagon-plus": {
     "category": "Interface",
@@ -22800,7 +22795,7 @@
       "underline",
       "text"
     ],
-    "animation": "write"
+    "animation": "pop"
   },
   "highway": {
     "category": "Places",
@@ -23045,7 +23040,7 @@
       "garden",
       "water"
     ],
-    "animation": "spin"
+    "animation": "wiggle"
   },
   "hospital": {
     "category": "Places",
@@ -23141,7 +23136,7 @@
       "reloj",
       "arena"
     ],
-    "animation": "spin-steps"
+    "animation": "rock"
   },
   "hourglass-end": {
     "category": "Interface",
@@ -23367,7 +23362,7 @@
       "territory",
       "home"
     ],
-    "animation": "wave"
+    "animation": "pop"
   },
   "house-flood-water": {
     "category": "Places",
@@ -24301,7 +24296,7 @@
       "clothing",
       "denim"
     ],
-    "animation": "pop"
+    "animation": "float"
   },
   "jeans-straight": {
     "category": "Objects",
@@ -24497,7 +24492,7 @@
       "old",
       "llaves"
     ],
-    "animation": "turn-key"
+    "animation": "rock"
   },
   "keyboard": {
     "category": "Technology",
@@ -26119,7 +26114,7 @@
       "place",
       "marker"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "location-dot-slash": {
     "category": "Places",
@@ -26145,7 +26140,7 @@
       "pin",
       "map"
     ],
-    "animation": "shake"
+    "animation": "float"
   },
   "location-minus": {
     "category": "Places",
@@ -26157,7 +26152,7 @@
       "pin",
       "map"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "location-pen": {
     "category": "Places",
@@ -26223,7 +26218,7 @@
       "pin",
       "map"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "location-question": {
     "category": "Places",
@@ -26262,7 +26257,7 @@
       "pin",
       "map"
     ],
-    "animation": "bounce"
+    "animation": "float"
   },
   "lock": {
     "category": "Security",
@@ -26325,7 +26320,7 @@
       "unlocked",
       "access"
     ],
-    "animation": "turn-key"
+    "animation": "wiggle"
   },
   "lock-open": {
     "category": "Security",
@@ -26390,7 +26385,7 @@
       "dessert",
       "chupeta"
     ],
-    "animation": "spin"
+    "animation": "wiggle"
   },
   "loveseat": {
     "category": "Objects",
@@ -26654,7 +26649,7 @@
       "new",
       "letter"
     ],
-    "animation": "wave"
+    "animation": "pulse"
   },
   "mailbox-open-empty": {
     "category": "Communication",
@@ -26747,7 +26742,7 @@
       "directions",
       "mapa"
     ],
-    "animation": "flip"
+    "animation": "float"
   },
   "map-location-dot": {
     "category": "Places",
@@ -27788,7 +27783,7 @@
       "laboratory",
       "microscopio"
     ],
-    "animation": "wiggle"
+    "animation": "pop"
   },
   "microwave": {
     "category": "Objects",
@@ -28310,7 +28305,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-full": {
     "category": "Weather",
@@ -28322,7 +28317,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "moon-last-quarter": {
     "category": "Weather",
@@ -28335,7 +28330,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-new": {
     "category": "Weather",
@@ -28347,7 +28342,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-over-sun": {
     "category": "Weather",
@@ -28362,7 +28357,7 @@
       "day",
       "bright"
     ],
-    "animation": "spin-slow"
+    "animation": "float"
   },
   "moon-star": {
     "category": "Weather",
@@ -28397,7 +28392,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-waning-gibbous": {
     "category": "Weather",
@@ -28410,7 +28405,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-waxing-crescent": {
     "category": "Weather",
@@ -28423,7 +28418,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moon-waxing-gibbous": {
     "category": "Weather",
@@ -28436,7 +28431,7 @@
       "night",
       "astronomy"
     ],
-    "animation": "spin-slow"
+    "animation": "glow"
   },
   "moped": {
     "category": "Objects",
@@ -28495,7 +28490,7 @@
       "grid",
       "spreadsheet"
     ],
-    "animation": "pop"
+    "animation": "pulse"
   },
   "motorcycle": {
     "category": "Places",
@@ -29426,7 +29421,7 @@
       "polygon",
       "eight"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "octagon-check": {
     "category": "Status",
@@ -29575,7 +29570,7 @@
       "energy",
       "petróleo"
     ],
-    "animation": "wobble"
+    "animation": "pop"
   },
   "olive": {
     "category": "Nature",
@@ -29740,7 +29735,7 @@
       "animal",
       "buho"
     ],
-    "animation": "blink"
+    "animation": "float"
   },
   "padel": {
     "category": "Objects",
@@ -30243,7 +30238,7 @@
       "love",
       "paz"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "peach": {
     "category": "Objects",
@@ -30558,7 +30553,7 @@
       "polygon",
       "five"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "people": {
     "category": "People",
@@ -30747,7 +30742,7 @@
       "percentage",
       "porcentaje"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "period": {
     "category": "Letters & Numbers",
@@ -31448,7 +31443,7 @@
       "shop",
       "store"
     ],
-    "animation": "swing"
+    "animation": "pop"
   },
   "person-simple": {
     "category": "People",
@@ -31619,7 +31614,7 @@
       "house",
       "glass"
     ],
-    "animation": "pop"
+    "animation": "nudge-right"
   },
   "person-to-door": {
     "category": "People",
@@ -31634,7 +31629,7 @@
       "enter",
       "exit"
     ],
-    "animation": "turn-y"
+    "animation": "nudge-right"
   },
   "person-to-portal": {
     "category": "People",
@@ -31674,7 +31669,7 @@
       "rotate",
       "undo"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "person-walking-arrow-right": {
     "category": "People",
@@ -32264,7 +32259,7 @@
       "shut",
       "off"
     ],
-    "animation": "spin"
+    "animation": "wiggle"
   },
   "pisces": {
     "category": "Religion",
@@ -32516,7 +32511,7 @@
       "astronomy",
       "orbit"
     ],
-    "animation": "spin-slow"
+    "animation": "float"
   },
   "planet-ringed": {
     "category": "Nature",
@@ -32589,7 +32584,7 @@
       "audio",
       "reproducir"
     ],
-    "animation": "nudge-right"
+    "animation": "nudge-left"
   },
   "play-pause": {
     "category": "Media",
@@ -32699,7 +32694,7 @@
       "sumar",
       "añadir"
     ],
-    "animation": "quarter"
+    "animation": "pop"
   },
   "plus-large": {
     "category": "Interface",
@@ -32888,7 +32883,7 @@
       "sport",
       "billar"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "poop": {
     "category": "Objects",
@@ -33106,7 +33101,7 @@
       "loading",
       "percent"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "progress-quarter": {
     "category": "Status",
@@ -33117,7 +33112,7 @@
       "loading",
       "percent"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "progress-three-quarters": {
     "category": "Status",
@@ -33129,7 +33124,7 @@
       "loading",
       "percent"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "projector": {
     "category": "Music & Audio",
@@ -33204,7 +33199,7 @@
       "machine",
       "bomba"
     ],
-    "animation": "spin"
+    "animation": "shake"
   },
   "pump-medical": {
     "category": "Health",
@@ -33872,7 +33867,7 @@
       "film",
       "fishing"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "reflect-both": {
     "category": "Actions",
@@ -33987,7 +33982,7 @@
       "single",
       "track"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "reply": {
     "category": "Communication",
@@ -34056,7 +34051,7 @@
       "loop",
       "social"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "rhombus": {
     "category": "Interface",
@@ -34103,7 +34098,7 @@
       "diamond",
       "anillo"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "ring-diamond": {
     "category": "Objects",
@@ -34158,7 +34153,7 @@
       "structure",
       "puente"
     ],
-    "animation": "drive"
+    "animation": "pop"
   },
   "road-circle-check": {
     "category": "Places",
@@ -34317,7 +34312,7 @@
       "warning",
       "retry"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "rotate-left": {
     "category": "Actions",
@@ -34468,7 +34463,7 @@
       "football",
       "sport"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "ruler": {
     "category": "Objects",
@@ -35070,7 +35065,7 @@
       "scripture",
       "rollo"
     ],
-    "animation": "flip"
+    "animation": "float"
   },
   "scrubber": {
     "category": "Objects",
@@ -35124,7 +35119,7 @@
       "certified",
       "verified"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "seal-exclamation": {
     "category": "Interface",
@@ -35962,7 +35957,7 @@
       "nasa",
       "orbit"
     ],
-    "animation": "nudge-right"
+    "animation": "nudge-up"
   },
   "shuttlecock": {
     "category": "Objects",
@@ -36030,8 +36025,7 @@
       "store",
       "board"
     ],
-    "animation": "swing",
-    "origin": "50% 10%"
+    "animation": "pulse"
   },
   "sign-post": {
     "category": "Places",
@@ -36042,7 +36036,7 @@
       "road",
       "way"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "sign-posts": {
     "category": "Places",
@@ -36052,7 +36046,7 @@
       "directions",
       "crossroads"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "sign-posts-wrench": {
     "category": "Places",
@@ -36064,7 +36058,7 @@
       "repair",
       "road"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "signal": {
     "category": "Technology",
@@ -36272,7 +36266,7 @@
       "road",
       "crossroads"
     ],
-    "animation": "swing"
+    "animation": "pulse"
   },
   "sim-card": {
     "category": "Technology",
@@ -36475,7 +36469,7 @@
       "loading",
       "diagonal"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "slash-back": {
     "category": "Letters & Numbers",
@@ -36719,7 +36713,7 @@
       "cold",
       "weather"
     ],
-    "animation": "spin-slow"
+    "animation": "float"
   },
   "snowman": {
     "category": "Weather",
@@ -36819,7 +36813,7 @@
       "space",
       "sun"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "sort": {
     "category": "Arrows",
@@ -38534,7 +38528,7 @@
       "box",
       "button"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "square-question": {
     "category": "Interface",
@@ -39059,7 +39053,7 @@
       "wand",
       "rod"
     ],
-    "animation": "glow"
+    "animation": "rock"
   },
   "staff-snake": {
     "category": "Health",
@@ -39104,7 +39098,7 @@
       "rubber",
       "sello"
     ],
-    "animation": "bounce"
+    "animation": "squash"
   },
   "standard-definition": {
     "category": "Media",
@@ -39168,7 +39162,7 @@
       "warning",
       "important"
     ],
-    "animation": "star"
+    "animation": "pop"
   },
   "star-half": {
     "category": "Interface",
@@ -39178,7 +39172,7 @@
       "rating",
       "review"
     ],
-    "animation": "star"
+    "animation": "pop"
   },
   "star-half-stroke": {
     "category": "Interface",
@@ -39224,7 +39218,7 @@
       "shine",
       "four"
     ],
-    "animation": "spin"
+    "animation": "pop"
   },
   "star-pointed-half": {
     "category": "Interface",
@@ -39650,7 +39644,7 @@
       "weather",
       "polvo"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "sun-haze": {
     "category": "Weather",
@@ -39675,7 +39669,7 @@
       "day",
       "bright"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "sunglasses": {
     "category": "People",
@@ -39752,7 +39746,7 @@
       "switch",
       "trade"
     ],
-    "animation": "spin"
+    "animation": "rock"
   },
   "swap-arrows": {
     "category": "Arrows",
@@ -40607,7 +40601,7 @@
       "duct",
       "cinta"
     ],
-    "animation": "spin"
+    "animation": "wiggle"
   },
   "tarp": {
     "category": "Objects",
@@ -41004,7 +40998,7 @@
       "shell",
       "cli"
     ],
-    "animation": "blink"
+    "animation": "pulse"
   },
   "text": {
     "category": "Letters & Numbers",
@@ -41365,7 +41359,7 @@
       "tread",
       "llanta"
     ],
-    "animation": "spin"
+    "animation": "drive"
   },
   "toggle-off": {
     "category": "Interface",
@@ -41409,7 +41403,7 @@
       "bathroom",
       "papel"
     ],
-    "animation": "spin"
+    "animation": "bounce"
   },
   "toilet-paper-check": {
     "category": "Objects",
@@ -41421,7 +41415,7 @@
       "bathroom",
       "papel"
     ],
-    "animation": "spin"
+    "animation": "bounce"
   },
   "toilet-paper-slash": {
     "category": "Objects",
@@ -41445,7 +41439,7 @@
       "bathroom",
       "papel"
     ],
-    "animation": "spin"
+    "animation": "bounce"
   },
   "toilet-paper-under-slash": {
     "category": "Objects",
@@ -41470,7 +41464,7 @@
       "bathroom",
       "papel"
     ],
-    "animation": "spin"
+    "animation": "bounce"
   },
   "toilet-portable": {
     "category": "Places",
@@ -42392,7 +42386,7 @@
       "three",
       "petals"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "triple-chevrons-down": {
     "category": "Arrows",
@@ -42922,7 +42916,7 @@
       "dj",
       "music"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "turtle": {
     "category": "Nature",
@@ -44457,7 +44451,7 @@
       "roomba",
       "cleaning"
     ],
-    "animation": "spin-slow"
+    "animation": "pop"
   },
   "value-absolute": {
     "category": "Letters & Numbers",
@@ -44502,7 +44496,7 @@
       "caja",
       "fuerte"
     ],
-    "animation": "turn-key"
+    "animation": "shake"
   },
   "vent-damper": {
     "category": "Objects",
@@ -44620,7 +44614,7 @@
       "infection",
       "disease"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "vials": {
     "category": "Health",
@@ -45073,7 +45067,7 @@
       "clothes",
       "lavadora"
     ],
-    "animation": "spin"
+    "animation": "shake"
   },
   "watch": {
     "category": "Objects",
@@ -45084,7 +45078,7 @@
       "clock",
       "reloj"
     ],
-    "animation": "tick"
+    "animation": "pop"
   },
   "watch-calculator": {
     "category": "Technology",
@@ -45115,7 +45109,7 @@
       "smartwatch",
       "wearable"
     ],
-    "animation": "tick"
+    "animation": "pulse"
   },
   "water": {
     "category": "Nature",
@@ -45303,8 +45297,7 @@
       "heavy",
       "pesa"
     ],
-    "animation": "swing",
-    "origin": "50% 10%"
+    "animation": "rock"
   },
   "weight-scale": {
     "category": "Health",
@@ -45536,7 +45529,7 @@
       "power",
       "eolica"
     ],
-    "animation": "spin"
+    "animation": "pulse"
   },
   "wind-warning": {
     "category": "Weather",
@@ -45723,7 +45716,7 @@
       "door",
       "corona"
     ],
-    "animation": "spin-slow"
+    "animation": "pulse"
   },
   "wrench": {
     "category": "Objects",
@@ -45769,7 +45762,7 @@
       "salir",
       "equis"
     ],
-    "animation": "quarter"
+    "animation": "pop"
   },
   "x-ray": {
     "category": "Health",
